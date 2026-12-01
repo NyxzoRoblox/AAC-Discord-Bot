@@ -25,6 +25,7 @@ async def setup_hook():
     await bot.load_extension("commands.ping")
     await bot.load_extension("commands.enemy")
     await bot.load_extension("commands.status")
+    await bot.load_extension("commands.item")
     await bot.tree.sync()
     print("Commands loaded")
 
