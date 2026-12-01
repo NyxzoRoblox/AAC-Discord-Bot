@@ -1,0 +1,66 @@
+# Scarecrow (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Scarecrow)
+
+enemy = {
+    "name": "Scarecrow",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Scarecrow",
+    "caption": "\"Just standing here\"",
+    "roles": [
+        {
+            "area": "Pumpkin Road",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Pumpkin Road",
+    "enemy_type": "Plant",
+    "hp": {
+        "solo": "28",
+        "duo": "39",
+        "trio": "50",
+        "quad": "62",
+        "squad": "73",
+    },
+    "initiative": "3-6?",
+    "dodge_chance": "5%",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: 5-8",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Swipe",
+            "damage": "6",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+        {
+            "name": "Needle in the Haystack",
+            "damage": "5",
+            "type": "Physical",
+            "target": "All Enemies",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Bleed (2)",
+        },
+        {
+            "name": "Barnyard Beatdown",
+            "damage": "5 * 3",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Bleed (1)\nHemorrhage (1)",
+        },
+    ],
+}

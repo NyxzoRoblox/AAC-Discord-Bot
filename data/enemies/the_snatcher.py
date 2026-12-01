@@ -1,0 +1,91 @@
+# The Snatcher (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/The_Snatcher)
+
+enemy = {
+    "name": "The Snatcher",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/The_Snatcher",
+    "caption": "bait used to be beli- IS THAT THE SNATCHER?!?!",
+    "roles": [
+        {
+            "area": "Timestream Event",
+            "role": "Area Boss",
+        },
+        {
+            "area": "Timestream Entanglement One-Shot bosses",
+            "role": "Boss",
+        },
+        {
+            "area": "Timestream Entanglement One-Shot",
+            "role": "Event Boss",
+        },
+    ],
+    "location": "The Empire",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "130",
+        "duo": "221",
+        "trio": "312",
+        "quad": "403",
+        "squad": "494",
+    },
+    "initiative": "?",
+    "dodge_chance": "Can't Dodge",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Snatcher's Cloth", "Gold: 49", "XP: ?"],
+    "passives": [
+        {
+            "name": "The Snatchening (Trigger)",
+            "description": "Once The Snatcher loses 20% of its HP, it receives the The Snatcher status effect, a warning that it is about to use The Snatchening. The move is canceled by dealing 20% of its Max HP.",
+        },
+    ],
+    "moves": [
+        {
+            "name": "Dement",
+            "damage": "5",
+            "type": "Dark",
+            "target": "All Enemies",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+        {
+            "name": "Watching Beam",
+            "damage": "13",
+            "type": "Chaos",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Fear (1)\nVulnerable (3)\nMortal Wound (3)\nSelf Effects: Regeneration (3)\nUndodgeable",
+        },
+        {
+            "name": "Swallowing Darkness",
+            "damage": "10",
+            "type": "Dark",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Blinded (3)\nCrippled (3)\nBleed (3)",
+        },
+        {
+            "name": "Swarm of Claws",
+            "damage": "3.5 * 3",
+            "type": "Physical",
+            "target": "All Enemies (Line attack)",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Bleed (1)\nBlinded (1)\nRuptured (1)\n30% Lifesteal\nUndodgeable",
+        },
+        {
+            "name": "The Snatchening",
+            "damage": "20% MaxHP (10 minimum) * 2",
+            "type": "True",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "?",
+            "effects": "Snatched (2)",
+            "notes": "Only used once The Snatcher loses 20% of its HP.\nCan be canceled by dealing 20% of its Max HP.",
+        },
+    ],
+}

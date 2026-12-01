@@ -1,0 +1,68 @@
+# Assassin (Enemy) (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Assassin)
+
+enemy = {
+    "name": "Assassin (Enemy)",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Assassin",
+    "caption": "\"Hey kid, want some lettuce?\"",
+    "roles": [
+        {
+            "area": "Forest",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Forest - Strange Man",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "40",
+        "duo": "68",
+        "trio": "96",
+        "quad": "124",
+        "squad": "152",
+    },
+    "initiative": "14",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Shadowed Soul", "Gold:", "XP:"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Shadowed Strike",
+            "damage": "4",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1), Gaping Wound (1), Backalley Toxin (1), Hivekin Toxin (1), Fey Toxin (1)",
+        },
+        {
+            "name": "Blade Barrage",
+            "damage": "5",
+            "type": "Physical",
+            "target": "All Enemies",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Bleed (3), Precision (10%), Gaping Wound (2), Backalley Toxin (1), Hivekin Toxin (1), Fey Toxin (1)",
+        },
+        {
+            "name": "Behind You!",
+            "damage": "14",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "3",
+            "effects": "Bleed (3), Vulnerable (2), Gaping Wound (2), Backalley Toxin (1), Hivekin Toxin (1), Fey Toxin (1)",
+        },
+        {
+            "name": "Vicious Descent",
+            "damage": "9 * 2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "effects": "UniqueDoTMult (20%), Gaping Wound (2), Backalley Toxin (1), Hivekin Toxin (1), Fey Toxin (1)",
+        },
+    ],
+}

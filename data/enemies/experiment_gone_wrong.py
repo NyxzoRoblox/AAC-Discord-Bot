@@ -1,0 +1,67 @@
+# Experiment Gone Wrong (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Experiment_Gone_Wrong)
+
+enemy = {
+    "name": "Experiment Gone Wrong",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Experiment_Gone_Wrong",
+    "caption": "\"I see nothing wrong with me\"",
+    "roles": [
+        {
+            "area": "Spooky Science",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Spooky Science",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "32",
+        "duo": "45",
+        "trio": "58",
+        "quad": "70",
+        "squad": "83",
+    },
+    "initiative": "1-4?",
+    "dodge_chance": "5%",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Acidic Sludge",
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: 5-8",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Swipe",
+            "damage": "6",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+        {
+            "name": "Infected Bite",
+            "damage": "10",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "?",
+            "effects": "Poison (4)",
+        },
+        {
+            "name": "Smash",
+            "damage": "10",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "?",
+            "effects": "Stunned (1)",
+        },
+    ],
+}

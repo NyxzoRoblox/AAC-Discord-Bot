@@ -1,0 +1,73 @@
+# Knight General (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Knight_General)
+
+enemy = {
+    "name": "Knight General",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Knight_General",
+    "caption": "WHY.WONT.YOU.DIE?!",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Dungeon - Knight's Caravan",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "80",
+        "duo": "136",
+        "trio": "192",
+        "quad": "248",
+        "squad": "304",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Innocent Soul", "Gold: ?", "XP: ?"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Knight Slash",
+            "damage": "11",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+        },
+        {
+            "name": "Lay on Hands",
+            "healing": "17(?)",
+            "type": "Status",
+            "target": "Single Ally",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Imbued (2)",
+        },
+        {
+            "name": "Cross Slash",
+            "damage": "8 * 2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "4",
+        },
+        {
+            "name": "Shield of Faith",
+            "type": "Status",
+            "target": "Self",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Shield of Faith (3)",
+        },
+        {
+            "name": "Conquering Push",
+            "type": "Status",
+            "target": "All Allies",
+            "energy": "2",
+            "cooldown": "inf",
+            "effects": "Psyched Up (5), Maintained (2), Heal: 25% MaxHeal",
+        },
+    ],
+}

@@ -1,0 +1,67 @@
+# Void Being (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Void_Being)
+
+enemy = {
+    "name": "Void Being",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Void_Being",
+    "caption": "Nedyak's good buddy",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Other Enemy",
+        },
+    ],
+    "location": "Dungeon - Portal in the Dungeon",
+    "enemy_type": "Voidbeing",
+    "hp": {
+        "solo": "75",
+        "duo": "?",
+        "trio": "?",
+        "quad": "?",
+        "squad": "?",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Shard of Void", "Spell Scroll: Voidburn Bolt", "Abyssal Mass", "Gold: 14", "XP: 91"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Void Furnace",
+            "damage": "3 * 2",
+            "type": "Void",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Voidblaze (1)\nCurrentHPDamage (3.5%)",
+        },
+        {
+            "name": "Veil of Stars",
+            "type": "Status",
+            "target": "All Allies",
+            "energy": "1",
+            "cooldown": "5",
+            "effects": "Shield (10)\nMaxShield (12%)",
+        },
+        {
+            "name": "Soul Sap",
+            "damage": "10",
+            "type": "Force",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "6",
+            "effects": "Fear (1)\nFractured (2)\nWeakened Soul (2)\nSelf Effects: Energized (1)",
+        },
+        {
+            "name": "Void Puncture",
+            "damage": "7 * 2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "6",
+            "effects": "Bleed (1)\nHemorrhage (1)\nMissingHPDamage (10%)",
+        },
+    ],
+}

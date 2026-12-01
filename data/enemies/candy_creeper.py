@@ -1,0 +1,67 @@
+# Candy Creeper (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Candy_Creeper)
+
+enemy = {
+    "name": "Candy Creeper",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Candy_Creeper",
+    "caption": "\"Pixie ate too much candy\"",
+    "roles": [
+        {
+            "area": "Hallow Street",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Hallow Street",
+    "enemy_type": "Small",
+    "hp": {
+        "solo": "18",
+        "duo": "25",
+        "trio": "32",
+        "quad": "40",
+        "squad": "47",
+    },
+    "initiative": "2-5?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Glitter",
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: 15-20",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Rock Candy Barrage",
+            "damage": "2",
+            "type": "Force",
+            "target": "Random Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "None.",
+        },
+        {
+            "name": "Festive Lights",
+            "damage": "7",
+            "type": "Psychic",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Wonder (3)",
+        },
+        {
+            "name": "Treats",
+            "damage": "0",
+            "type": "Status",
+            "target": "Single Ally",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Heal (7 + 10% Max Heal)",
+        },
+    ],
+}

@@ -1,0 +1,67 @@
+# Nightstalker (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Nightstalker_(Enemy))
+
+enemy = {
+    "name": "Nightstalker",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Nightstalker_(Enemy)",
+    "caption": "So good at stealth you forget he even exists.",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Dungeon - Nightstalker",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "65",
+        "duo": "111",
+        "trio": "156",
+        "quad": "201",
+        "squad": "247",
+    },
+    "initiative": "50",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "25% (Shrouded)",
+    "crit_damage": "130%",
+    "energy_gain": "0%",
+    "drops": ["Amoral Soul", "Gold: ?", "XP: ?"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Shoot Bow",
+            "damage": "9",
+            "type": "Force (Shrouded)",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+        },
+        {
+            "name": "Assassin's Shot",
+            "damage": "15",
+            "type": "Force",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "5",
+            "effects": "Elven Mark (3)",
+        },
+        {
+            "name": "Hail of Arrows",
+            "damage": "2.5 * 3",
+            "type": "Force (Shrouded)",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "5",
+        },
+        {
+            "name": "Soulrip Arrow",
+            "damage": "20",
+            "type": "Force",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "6",
+            "effects": "Soulrend (3)",
+            "notes": "Undodgeable\nUnblockable",
+        },
+    ],
+}

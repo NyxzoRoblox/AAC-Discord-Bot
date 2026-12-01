@@ -1,0 +1,108 @@
+# Alar, Twisted Blade of Aion (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Alar)
+
+enemy = {
+    "name": "Alar, Twisted Blade of Aion",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Alar",
+    "caption": "NIHIL! NIHIL! NIHIL!",
+    "roles": [
+        {
+            "area": "Timestream Event",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Timestream Entanglement One-shot Subareas",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Timestream Entanglement One-Shot",
+            "role": "Event Boss",
+        },
+    ],
+    "location": "Event",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "180",
+        "duo": "306",
+        "trio": "432",
+        "quad": "558",
+        "squad": "684",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Fragment of Aion", "Gold: ?", "XP: ?"],
+    "passives": [
+        {
+            "name": "Dance of Darkness",
+            "description": "Attacks have a 15% chance to miss Alar. Missing Alar makes you Vulnerable for 2 turns.",
+        },
+        {
+            "name": "Ceaseless Cuts",
+            "description": "Alar will always start with the status effect Ceaseless Cuts (999).",
+        },
+        {
+            "name": "Nihil",
+            "description": "Beware the dark spear that has reared its ugly head. A sinking feeling builds up in your stomach as you watch in wait, and terror, as the clock strikes twelve.",
+        },
+    ],
+    "moves": [
+        {
+            "name": "Instinct Slash",
+            "damage": "20% MissingHP (15 Minimum)",
+            "type": "Dark",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Ruptured (2)\nBleed (2)",
+        },
+        {
+            "name": "Heartless Thrust",
+            "damage": "18",
+            "type": "Dark",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Bleed (3)\nHemorrhage (3)\nFractured (3)",
+        },
+        {
+            "name": "Hate Fueled Hex",
+            "damage": "12",
+            "type": "Chaos",
+            "target": "All Enemies",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Blinded (3)\nEnfeebled (3)\n200% Lifesteal\nUndodgeable",
+        },
+        {
+            "name": "Descending Skies",
+            "damage": "4 * 4",
+            "type": "Dark",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Soulrend (1)\nTimerend (1)\nBleed (1)\nMortal Wound (1)",
+        },
+        {
+            "name": "Stepping Blow",
+            "damage": "20 + 20% MaxHP",
+            "type": "Dark",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "?",
+            "effects": "Bleed (4)\nRuptured (3)\nStunned (1)\nSelf Effects: Keen (4)",
+        },
+        {
+            "name": "Nihil",
+            "damage": "Instant Death",
+            "type": "?",
+            "target": "All Enemies",
+            "energy": "0",
+            "cooldown": "?",
+            "effects": "Undodgeable\nUnblockable\nUnmissable",
+            "notes": "Only usable once \"Nihil\" reaches 12 stacks.",
+        },
+    ],
+}

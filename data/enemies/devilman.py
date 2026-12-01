@@ -1,19 +1,21 @@
 # Devilman (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Devilman)
 
 enemy = {
-    "enemy_type": "?",
-    "initiative": "?",
-    "dodge_chance": "?",
-    "block_chance": "?",
-    "energy_gain": "37%",
-    "crit_chance": "37%",
-    "crit_damage": "137%",
-    "drops": ["Defiant Soul", "Gold: ?", "XP: ?"],
-    "location": "Dungeon - A Challenger in the Dark",
     "name": "Devilman",
-    "caption": "Jackpot!",
-    "page": "Devilman",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Devilman",
+    "caption": "Jackpot!",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+    ],
+    "location": "Dungeon - A Challenger in the Dark",
+    "enemy_type": "?",
     "hp": {
         "solo": "166",
         "duo": "282",
@@ -21,6 +23,19 @@ enemy = {
         "quad": "515",
         "squad": "630",
     },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "37%",
+    "crit_damage": "137%",
+    "energy_gain": "37%",
+    "drops": ["Defiant Soul", "Gold: ?", "XP: ?"],
+    "passives": [
+        {
+            "name": "SSStyle",
+            "description": "Landing crits increases SSStyle. Gain 1% crit damage and 2% crit chance per stack. Killing enemies grants 1 energy and 5 SSStyle.",
+        },
+    ],
     "moves": [
         {
             "name": "Combo",
@@ -55,24 +70,6 @@ enemy = {
             "target": "All Enemies",
             "energy": "5",
             "cooldown": "?",
-        },
-    ],
-    "passives": [
-        {
-            "name": "SSStyle",
-            "description": "Landing crits increases SSStyle. Gain 1% crit damage and 2% crit chance per stack. Killing enemies grants 1 energy and 5 SSStyle.",
-        },
-    ],
-    "roles": [
-        {
-            "area": "Dungeon",
-            "role": "Mini-Boss",
-        },
-        {
-            "area": "Dungeon",
-            "role": "Mini-Boss",
-            "source_page": "NPCs",
-            "overview": "Found in the A Challenger in the Dark encounter. Start combat dialogue by picking the \"Prepare for battle\" dialogue option.",
         },
     ],
 }

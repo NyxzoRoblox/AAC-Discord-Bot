@@ -1,0 +1,67 @@
+# Goldhand Elias (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Goldhand_Elias)
+
+enemy = {
+    "name": "Goldhand Elias",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Goldhand_Elias",
+    "caption": "This guy has lore. Probably.",
+    "roles": [
+        {
+            "area": "Forest",
+            "role": "Other Enemy",
+        },
+    ],
+    "location": "Forest - Elven Camp (Dwarf exclusive option)",
+    "enemy_type": "Elf",
+    "hp": {
+        "solo": "45",
+        "duo": "77",
+        "trio": "108",
+        "quad": "139",
+        "squad": "171",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "130%",
+    "energy_gain": "?",
+    "drops": ["Goldhand's Blade", "Gold: 40", "XP: 23"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Scout's Mark",
+            "target": "All Enemies",
+            "energy": "0",
+            "cooldown": "?",
+            "effects": "Elven Mark (4)\nSelf Effects: Counter (2)",
+            "notes": "Always used on the first turn.\nCan be used multiple times, the cooldown is just unknown.",
+        },
+        {
+            "name": "Grass Dance",
+            "damage": "5*3",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "?",
+            "effects": "Bleed (1 per hit)\nDisplaced (1 per hit)",
+        },
+        {
+            "name": "Ranger Advance",
+            "damage": "8",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Vulnerable (1)",
+        },
+        {
+            "name": "Counter: Swift Reply",
+            "damage": "9",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+    ],
+}

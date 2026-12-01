@@ -1,0 +1,67 @@
+# Super Vagrant (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Super_Vagrant)
+
+enemy = {
+    "name": "Super Vagrant",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Super_Vagrant",
+    "caption": "Pure. Aura.",
+    "roles": [
+        {
+            "area": "Sewers",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Sewers - A Vat of Acid",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "163",
+        "duo": "277",
+        "trio": "391",
+        "quad": "505",
+        "squad": "619",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Evolved Soul", "Gold: 1", "XP: 65"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Strong Left",
+            "damage": "8.5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Toxin X (2)",
+        },
+        {
+            "name": "Make Your Move",
+            "type": "Status",
+            "target": "Self",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Counter (4)",
+        },
+        {
+            "name": "Obliterating Barrage",
+            "damage": "4.5 * 9",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "4",
+            "effects": "Toxin X (1) per hit, Poison Stacks 0.25, 10% Crit Chance, 25% Crit Damage.",
+        },
+        {
+            "name": "Counter: Far Too Slow",
+            "damage": "12",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "?",
+            "cooldown": "?",
+            "effects": "Toxin X (2)",
+        },
+    ],
+}

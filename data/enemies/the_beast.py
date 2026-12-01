@@ -1,0 +1,66 @@
+# The Beast (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/The_Beast)
+
+enemy = {
+    "name": "The Beast",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/The_Beast",
+    "caption": "Who let the dog out!",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Dungeon - A Wild Beast",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "180",
+        "duo": "306",
+        "trio": "432",
+        "quad": "558",
+        "squad": "684",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Beastly Soul", "Gold: ?", "XP: ?"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Strike",
+            "damage": "6",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+        },
+        {
+            "name": "Wolf Step",
+            "damage": "11",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+        },
+        {
+            "name": "Sweep",
+            "damage": "10",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Crippled (3)",
+        },
+        {
+            "name": "Wild Swipes",
+            "damage": "5 * 5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "effects": "This skill gains a flat +0.15 base damage per Bleed stack and deals 1% of the target's max HP per hit.",
+        },
+    ],
+}

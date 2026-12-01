@@ -1,15 +1,13 @@
 import discord
 from discord import app_commands
 
-from data.enemies import bone_drake, devilman, goblin
+from data.enemy_list import enemy_list
 
 # All enemies the bot knows, looked up by their name in lowercase.
-# To add an enemy: make its file in data/enemies, import it above, add it here.
-enemies = {
-    "bone drake": bone_drake.enemy,
-    "devilman": devilman.enemy,
-    "goblin": goblin.enemy,
-}
+# (The list of enemy files is in data/enemy_list.py.)
+enemies = {}
+for enemy in enemy_list:
+    enemies[enemy["name"].lower()] = enemy
 
 # How many players each party size has.
 party_sizes = {"duo": 2, "trio": 3, "quad": 4, "squad": 5}
@@ -48,9 +46,16 @@ def make_embed(enemy):
     # Builds the Discord message box for one enemy.
     role = enemy["roles"][0]["role"]
 
-    # Colour: blue for normal enemies, orange for mini-bosses, red for bosses.
+    # Colour: blue for normal enemies, yellow for trainers, purple for event/special,
+    # orange for mini-bosses and other enemies, red for everything else (bosses).
     if role == "Normal Enemy":
         color = discord.Color.blue()
+    elif role == "Trainer":
+        color = discord.Color.yellow()
+    elif role == "Event / Special Enemy":
+        color = discord.Color.purple()
+    elif role == "Other Enemy":
+        color = discord.Color.orange()
     elif "Mini" in role:
         color = discord.Color.orange()
     else:
@@ -68,7 +73,7 @@ def make_embed(enemy):
     hp_text = "Solo: " + solo_hp + "\n"
     for size in party_sizes:
         hp = enemy["hp"][size]
-        if hp == "?":
+        if hp == "?" and solo_hp != "?":
             hp = party_hp(solo_hp, party_sizes[size], extra)
         hp_text = hp_text + size.title() + ": " + hp + "\n"
 
@@ -103,11 +108,13 @@ async def setup(bot):
         found = enemies[name.lower()]
         await interaction.response.send_message(embed=make_embed(found))
 
-    # Name suggestions while the user is typing.
+    # Name suggestions while the user is typing (Discord shows at most 25).
     @enemy.autocomplete("name")
     async def suggest_names(interaction: discord.Interaction, current: str):
         suggestions = []
         for found in enemies.values():
             if current.lower() in found["name"].lower():
                 suggestions.append(app_commands.Choice(name=found["name"], value=found["name"]))
+            if len(suggestions) == 25:
+                break
         return suggestions

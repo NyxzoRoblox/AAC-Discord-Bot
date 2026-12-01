@@ -1,0 +1,68 @@
+# Akris, The Tethered (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Akris,_The_Tethered)
+
+enemy = {
+    "name": "Akris, The Tethered",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Akris,_The_Tethered",
+    "caption": "i am man of trees",
+    "roles": [
+        {
+            "area": "Hallow Street",
+            "role": "Event Boss",
+        },
+    ],
+    "location": "???",
+    "enemy_type": "Terrorwood",
+    "hp": {
+        "solo": "90",
+        "duo": "?",
+        "trio": "?",
+        "quad": "?",
+        "squad": "?",
+    },
+    "initiative": "4",
+    "dodge_chance": "10%",
+    "block_chance": "15%",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["None", "Gold: 20-30", "XP: ???"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Terrorwood Slice",
+            "damage": "8",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+        },
+        {
+            "name": "Hallow Piercer",
+            "damage": "6*2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Vulnerable - 2, Hallowflame 1",
+        },
+        {
+            "name": "Night Harvester",
+            "damage": "8*2",
+            "type": "Physical",
+            "target": "Line",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Mortal Wound - 1, Hallowflame - 1, BurnStackDamage - 1, 100% Lifesteal",
+        },
+        {
+            "name": "Unleashed Horror",
+            "damage": "4",
+            "type": "Dark",
+            "target": "All Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "effects": "Fear - 1/4, Demoralized - 1",
+            "notes": "Undodgeable, Unmissable",
+        },
+    ],
+}

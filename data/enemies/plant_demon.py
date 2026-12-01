@@ -1,0 +1,72 @@
+# Plant Demon (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Plant_Demon)
+
+enemy = {
+    "name": "Plant Demon",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Plant_Demon",
+    "caption": "Is not a real thing",
+    "roles": [
+        {
+            "area": "Forest - A Verdant Glade",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Forest - A Verdant Glade",
+    "enemy_type": "Plant",
+    "hp": {
+        "solo": "275",
+        "duo": "?",
+        "trio": "?",
+        "quad": "?",
+        "squad": "?",
+    },
+    "initiative": "17",
+    "dodge_chance": "Can Dodge",
+    "block_chance": "Cannot Block",
+    "crit_chance": "Can Crit",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Virulent Soul"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Foliage Step",
+            "type": "Poison",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Poison (2)",
+        },
+        {
+            "name": "Demonic Pierce",
+            "type": "Poison",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "0",
+            "effects": "Poison (2)",
+        },
+        {
+            "name": "Photosynthesis",
+            "type": "Buff",
+            "target": "Self",
+            "energy": "1",
+            "cooldown": "0",
+            "effects": "Photosynthesis (2)",
+        },
+        {
+            "name": "Thorn Field",
+            "type": "Poison",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "0",
+            "effects": "Poison (3), Bleed (1)",
+        },
+        {
+            "name": "In Bloom",
+            "type": "Poison",
+            "target": "Single Enemy",
+            "energy": "4",
+            "cooldown": "0",
+            "effects": "Poison (3) Bloom (2)",
+        },
+    ],
+}

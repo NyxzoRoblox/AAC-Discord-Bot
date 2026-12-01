@@ -1,0 +1,71 @@
+# Antonio Seven Scales (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Antonio_Seven_Scales)
+
+enemy = {
+    "name": "Antonio Seven Scales",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Antonio_Seven_Scales",
+    "caption": "That's how mafia works",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+    ],
+    "location": "Dungeon - Kobold Mafia",
+    "enemy_type": "Draconic",
+    "hp": {
+        "solo": "100",
+        "duo": "170",
+        "trio": "240",
+        "quad": "310",
+        "squad": "380",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Mighty Soul", "Gold: 27", "XP: 130"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Bust a Cap",
+            "damage": "7",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Crippled (2)\nDragonflame (1)",
+        },
+        {
+            "name": "Marking Shot",
+            "damage": "7",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "4",
+            "effects": "Dragonflame (2)\nMarked (3)",
+        },
+        {
+            "name": "Illegal Switch",
+            "damage": "3 + 2% MaxHP * 7",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "0",
+            "effects": "Dragonflame (1) per hit",
+        },
+        {
+            "name": "Godfather's Blessing",
+            "type": "Status",
+            "target": "All Allies",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Heals 15 + 0.2 MaxHeal\nEnergized (1)\nRallied (4)",
+        },
+    ],
+}

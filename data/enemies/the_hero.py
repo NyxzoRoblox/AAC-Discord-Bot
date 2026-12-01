@@ -1,0 +1,68 @@
+# The Hero (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/The_Hero)
+
+enemy = {
+    "name": "The Hero",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/The_Hero",
+    "caption": "Bro thinks he's the main character",
+    "roles": [
+        {
+            "area": "Forest",
+            "role": "Trainer",
+        },
+    ],
+    "location": "The Forest - A Powerful Stranger",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "70",
+        "duo": "119",
+        "trio": "168",
+        "quad": "217",
+        "squad": "266",
+    },
+    "initiative": "9",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Stagnant Soul (Guaranteed)"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Hero's Cleave",
+            "damage": "9",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Crippled (2)",
+        },
+        {
+            "name": "Lacerating Slashes",
+            "damage": "7*2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Bleed (2)",
+        },
+        {
+            "name": "Cleave In Twain",
+            "damage": "12.6",
+            "type": "Physical",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Crippled (3)",
+        },
+        {
+            "name": "Meteor Strike",
+            "damage": "18",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "effects": "Stunned (1), Crippled (3), Vulnerable (3)",
+        },
+    ],
+}

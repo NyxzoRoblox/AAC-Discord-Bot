@@ -1,0 +1,66 @@
+# Giant Halloween Spirit (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Giant_Halloween_Spirit)
+
+enemy = {
+    "name": "Giant Halloween Spirit",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Giant_Halloween_Spirit",
+    "caption": "\"BOOOOOOOOOO!!!\"",
+    "roles": [
+        {
+            "area": "Spooky Science",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Spooky Science",
+    "enemy_type": "Ethereal",
+    "hp": {
+        "solo": "30",
+        "duo": "42",
+        "trio": "54",
+        "quad": "66",
+        "squad": "78",
+    },
+    "initiative": "4-7?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: 5-8",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Ghostly Swipe",
+            "damage": "4.6?",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Crippled (2)",
+        },
+        {
+            "name": "Hallowflame Bolt",
+            "damage": "5",
+            "type": "Dark",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "3",
+            "effects": "Hallowflame (2)",
+        },
+        {
+            "name": "Overwhelming Terror",
+            "damage": "15",
+            "type": "Psychic",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "effects": "Fear (1)\nWeakened (3)",
+        },
+    ],
+}

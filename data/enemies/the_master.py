@@ -1,0 +1,86 @@
+# The Master (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/The_Master)
+
+enemy = {
+    "name": "The Master",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/The_Master",
+    "caption": "We find the idea of 4 lives absurd... And you, didnt value- any of them.",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Dungeon",
+            "role": "Mini-Boss",
+        },
+    ],
+    "location": "Dungeon - A Dark Mirror",
+    "enemy_type": "Withered",
+    "hp": {
+        "solo": "155",
+        "duo": "264",
+        "trio": "372",
+        "quad": "480",
+        "squad": "589",
+    },
+    "initiative": "50",
+    "dodge_chance": "10%",
+    "block_chance": "10%",
+    "crit_chance": "10%",
+    "crit_damage": "130%",
+    "energy_gain": "25%",
+    "drops": ["Master's Giftbox", "Gold: 28", "XP: 109"],
+    "passives": [
+        {
+            "name": "The Master",
+            "description": "When this unit is supposed to die, heal to full health at the start of its next turn then lose 1 stack.",
+        },
+    ],
+    "moves": [
+        {
+            "name": "Pox Fairies",
+            "damage": "5 * 3",
+            "type": "Force",
+            "target": "All Enemies",
+            "energy": "1",
+            "cooldown": "5",
+            "effects": "Poison (1)\nBlinded (1)\nBleed (1) per hit",
+        },
+        {
+            "name": "Old Reliable",
+            "damage": "8 * 3",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Crippled (1)\nFractured (1) per hit",
+        },
+        {
+            "name": "Flickering Blight",
+            "damage": "3.5 * 3",
+            "type": "Necrotic",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Banefire (1/2) per hit(?)\nUndodgeable",
+        },
+        {
+            "name": "Mana Chains",
+            "damage": "20",
+            "type": "Force",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "5",
+            "effects": "Off Balance (3)\nFear (2)\nUndodgeable",
+        },
+        {
+            "name": "Necrobloom",
+            "damage": "20",
+            "type": "Necrotic",
+            "target": "All Enemies",
+            "energy": "3",
+            "cooldown": "6",
+            "effects": "Poison (3)\n100% Lifesteal",
+        },
+    ],
+}

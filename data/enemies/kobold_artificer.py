@@ -1,0 +1,66 @@
+# Kobold Artificer (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Kobold_Artificer)
+
+enemy = {
+    "name": "Kobold Artificer",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Artificer",
+    "caption": "He went to Dragon University!",
+    "roles": [
+        {
+            "area": "Mines",
+            "role": "Trainer",
+        },
+    ],
+    "location": "Mines - A Kobold Inventor",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "42",
+        "duo": "71",
+        "trio": "101",
+        "quad": "130",
+        "squad": "160",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Innovative Soul", "Gold: ?", "XP: ?"],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Wrench Work",
+            "damage": "4.5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+        },
+        {
+            "name": "Fire Bomb",
+            "damage": "3.5",
+            "type": "Fire",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "5",
+            "notes": "Burn (1)",
+        },
+        {
+            "name": "Project Barrier",
+            "type": "Status",
+            "target": "Single Ally",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Shield (10 + 6% MaxShield)",
+        },
+        {
+            "name": "Electro Bomb",
+            "damage": "7",
+            "type": "Lightning",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "5",
+            "notes": "Stunned (1), Crippled (1)",
+        },
+    ],
+}

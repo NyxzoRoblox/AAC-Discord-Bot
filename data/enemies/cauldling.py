@@ -1,0 +1,66 @@
+# Cauldling (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Cauldling)
+
+enemy = {
+    "name": "Cauldling",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Cauldling",
+    "caption": "\"I'm Cauldro's favorite\"",
+    "roles": [
+        {
+            "area": "Pumpkin Road and summoned by Cauldro, Lord of Hallows'Eve",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Pumpkin Road and summoned by Cauldro, Lord of Hallows'Eve",
+    "enemy_type": "?",
+    "hp": {
+        "solo": "22",
+        "duo": "31",
+        "trio": "40",
+        "quad": "48",
+        "squad": "57",
+    },
+    "initiative": "1-4?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: ?",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Cauldling Claw",
+            "damage": "5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+        {
+            "name": "Bubbling Brew",
+            "damage": "5",
+            "type": "Dark",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "3",
+            "effects": "Hallowflame (2)",
+        },
+        {
+            "name": "Sour Coating",
+            "damage": "0",
+            "type": "Status",
+            "target": "All Ally",
+            "energy": "3",
+            "cooldown": "6",
+            "effects": "Refreshed (3)\nHeal (10)\nMax Heal (10%)",
+        },
+    ],
+}

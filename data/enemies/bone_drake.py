@@ -1,19 +1,21 @@
 # Bone Drake (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Bone_Drake)
 
 enemy = {
-    "enemy_type": "Skeletal",
-    "initiative": "15-18",
-    "dodge_chance": "Cannot Dodge",
-    "block_chance": "5%",
-    "energy_gain": "25%",
-    "crit_chance": "10%",
-    "crit_damage": "130%",
-    "drops": ["Necrosis Core", "Gold: 115", "XP: 306"],
-    "location": "Dungeon - Boss",
     "name": "Bone Drake",
-    "caption": "\\*annoying wailing noises bro like im begging to get murked*",
-    "page": "Bone Drake",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bone_Drake",
+    "caption": "\\*annoying wailing noises bro like im begging to get murked*",
+    "roles": [
+        {
+            "area": "Dungeon",
+            "role": "Area Boss",
+        },
+        {
+            "area": "Dungeon",
+            "role": "Boss",
+        },
+    ],
+    "location": "Dungeon - Boss",
+    "enemy_type": "Skeletal",
     "hp": {
         "solo": "235",
         "duo": "400",
@@ -21,6 +23,14 @@ enemy = {
         "quad": "728",
         "squad": "893",
     },
+    "initiative": "15-18",
+    "dodge_chance": "Cannot Dodge",
+    "block_chance": "5%",
+    "crit_chance": "10%",
+    "crit_damage": "130%",
+    "energy_gain": "25%",
+    "drops": ["Necrosis Core", "Gold: 115", "XP: 306"],
+    "passives": [],
     "moves": [
         {
             "name": "Dreadlord's Call",
@@ -83,19 +93,6 @@ enemy = {
             "energy": "2",
             "cooldown": "7",
             "effects": "Banefire (3)\nPoison (3)\nDoom (3)\nUndodgeable",
-        },
-    ],
-    "passives": [],
-    "roles": [
-        {
-            "area": "Dungeon",
-            "role": "Area Boss",
-        },
-        {
-            "area": "Dungeon",
-            "role": "Boss",
-            "source_page": "NPCs",
-            "overview": "Found at the end of the Dungeon.",
         },
     ],
 }

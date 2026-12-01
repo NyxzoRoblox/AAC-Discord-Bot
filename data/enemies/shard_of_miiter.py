@@ -1,0 +1,86 @@
+# Shard of Miiter (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Shard_of_Miiter)
+
+enemy = {
+    "name": "Shard of Miiter",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Shard_of_Miiter",
+    "caption": "I'M HERE TO KILL CHAOS",
+    "roles": [
+        {
+            "area": "Sewers",
+            "role": "Mini-Boss",
+        },
+        {
+            "area": "Sewers",
+            "role": "Mini-Boss",
+        },
+    ],
+    "location": "?",
+    "enemy_type": "Chaos",
+    "hp": {
+        "solo": "180",
+        "duo": "306",
+        "trio": "432",
+        "quad": "558",
+        "squad": "684",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": ["Purified Shard of Chaos", "Gold: ?", "XP: ?"],
+    "passives": [
+        {
+            "name": "Chaotic Possession",
+            "description": "Gains 1-2 additional Energy randomly at the start of its turn.",
+        },
+    ],
+    "moves": [
+        {
+            "name": "Alter Flesh",
+            "damage": "12",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (2)\nRandom Cultist (2)\nUndodgeable\nUnblockable",
+        },
+        {
+            "name": "Unsettling Visage",
+            "damage": "8",
+            "type": "Chaos",
+            "target": "All Enemies",
+            "energy": "1",
+            "cooldown": "4",
+            "effects": "Fear (1)\nRandom Cultist (2)\nUndodgeable\nUnblockable",
+        },
+        {
+            "name": "Reduce",
+            "damage": "8 + 10% CurrentHP",
+            "type": "Chaos",
+            "target": "All Enemies",
+            "energy": "2",
+            "cooldown": "4",
+            "effects": "Weakened Soul (2)\nRandom Cultist (2)\nUndodgeable\nUnblockable",
+        },
+        {
+            "name": "Flashing Fist: Final Punch of Obliteration",
+            "damage": "10 + 40% CurrentHP + 20% MaxHP",
+            "type": "Chaos",
+            "target": "Single Enemy",
+            "energy": "6",
+            "cooldown": "4",
+            "effects": "Fractured (3)\nCrit Chance - 99\nCrit Damage - 99\nUnblockable\nUndodgeable\nUnmissable\nIgnores Summons",
+        },
+        {
+            "name": "Total Speed: Full Fist Barrage of the Unburdened Storm",
+            "damage": "6 * 6",
+            "type": "Chaos",
+            "target": "Single Enemy",
+            "energy": "5",
+            "cooldown": "4",
+            "effects": "Crippled (1/2 per hit)\nRandom Cultist (1) per hit\nUndodgeable\nUnmissable\nIgnores Summons",
+        },
+    ],
+}

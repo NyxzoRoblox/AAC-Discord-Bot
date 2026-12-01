@@ -1,0 +1,66 @@
+# Goblin Noble (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Goblin_Noble)
+
+enemy = {
+    "name": "Goblin Noble",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Noble",
+    "caption": "The goblin aristocracy has arrived",
+    "roles": [
+        {
+            "area": "Forest",
+            "role": "Other Enemy",
+        },
+    ],
+    "location": "Forest - Busted Caravan",
+    "enemy_type": "?, Small",
+    "hp": {
+        "solo": "40",
+        "duo": "?",
+        "trio": "?",
+        "quad": "?",
+        "squad": "?",
+    },
+    "initiative": "?",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Noble's Sabre",
+        "Goblin Regent's Mandate",
+        "Goblin Thinking Cap",
+        "Fancy Monocle",
+        "Minor Healing Potion",
+        "Gold:",
+        "XP:",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Sabre Thrust",
+            "damage": "6",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "Bleed (1)",
+        },
+        {
+            "name": "Weakpoint",
+            "damage": "9.5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "?",
+        },
+        {
+            "name": "Flourish",
+            "damage": "7 x 3",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "3",
+            "cooldown": "?",
+            "effects": "Bleed (6)",
+        },
+    ],
+}

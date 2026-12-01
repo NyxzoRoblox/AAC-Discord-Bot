@@ -1,18 +1,17 @@
 # Goblin (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Goblin)
 
 enemy = {
-    "enemy_type": "?, Small",
-    "initiative": "5-8",
-    "dodge_chance": "?",
-    "block_chance": "?",
-    "crit_chance": "?",
-    "crit_damage": "130%",
-    "drops": ["Goblin Ear", "Leather Scrap", "Cloth", "Gold: 10-16", "XP: 15-17"],
-    "location": "The Forest - Normal Encounters",
     "name": "Goblin",
-    "caption": "MEGA KNIGHT!!!!!!",
-    "page": "Goblin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin",
+    "caption": "MEGA KNIGHT!!!!!!",
+    "roles": [
+        {
+            "area": "Forest",
+            "role": "Normal Enemy",
+        },
+    ],
+    "location": "The Forest - Normal Encounters",
+    "enemy_type": "?, Small",
     "hp": {
         "solo": "15-19",
         "duo": "?",
@@ -20,6 +19,14 @@ enemy = {
         "quad": "?",
         "squad": "?",
     },
+    "initiative": "5-8",
+    "dodge_chance": "?",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "130%",
+    "energy_gain": "?",
+    "drops": ["Goblin Ear", "Leather Scrap", "Cloth", "Gold: 10-16", "XP: 15-17"],
+    "passives": [],
     "moves": [
         {
             "name": "Tiny Strike",
@@ -37,13 +44,6 @@ enemy = {
             "energy": "2",
             "cooldown": "5",
             "notes": "Steals the targets golds.",
-        },
-    ],
-    "passives": [],
-    "roles": [
-        {
-            "area": "Forest",
-            "role": "Normal Enemy",
         },
     ],
 }

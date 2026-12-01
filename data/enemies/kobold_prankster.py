@@ -1,0 +1,72 @@
+# Kobold Prankster (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Kobold_Prankster)
+
+enemy = {
+    "name": "Kobold Prankster",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Prankster",
+    "caption": "\"An egg-cellent prank!\"",
+    "roles": [
+        {
+            "area": "Kobold Pranksters",
+            "role": "Event / Special Enemy",
+        },
+    ],
+    "location": "Kobold Pranksters",
+    "enemy_type": "Draconic and Small",
+    "hp": {
+        "solo": "20",
+        "duo": "28",
+        "trio": "36",
+        "quad": "44",
+        "squad": "52",
+    },
+    "initiative": "6-9?",
+    "dodge_chance": "15%",
+    "block_chance": "?",
+    "crit_chance": "?",
+    "crit_damage": "?",
+    "energy_gain": "?",
+    "drops": [
+        "Dragon's Hoard",
+        "Grovefarm Wildchews",
+        "Master's Soul-Snatchers",
+        "Mr. Bone's Wild Ride",
+        "Gold: 8-12",
+        "XP: ?",
+    ],
+    "passives": [],
+    "moves": [
+        {
+            "name": "Smack Down",
+            "damage": "5",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "0",
+            "cooldown": "0",
+            "effects": "None",
+        },
+        {
+            "name": "Spew Flame",
+            "damage": "10",
+            "type": "Fire",
+            "target": "Single Enemy",
+            "energy": "2",
+            "cooldown": "4?",
+            "effects": "Burn (3)",
+        },
+        {
+            "name": "Egg Barrage",
+            "damage": "2.5 * 2",
+            "type": "Physical",
+            "target": "Single Enemy",
+            "energy": "1",
+            "cooldown": "3",
+            "effects": "Crippled (1)",
+        },
+        {
+            "name": "Flee",
+            "target": "Self",
+            "energy": "0",
+            "cooldown": "0",
+        },
+    ],
+}
