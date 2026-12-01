@@ -1,70 +1,38 @@
 # /// script
 # requires-python = ">=3.12,<3.14"
-# dependencies = ["discord.py>=2.4"]
+# dependencies = ["discord.py", "python-dotenv"]
 # ///
-"""Start the AAC Discord bot:  uv run bot.py
-(the block above tells uv which Python and packages to use, so no other setup files are needed)"""
-from __future__ import annotations
+# The lines above tell uv which Python and packages the bot needs.
+# Start the bot with:  uv run bot.py
 
-import logging
 import os
-from pathlib import Path
+import sys
 
 import discord
 from discord.ext import commands
+from dotenv import load_dotenv
 
-log = logging.getLogger("aac_bot")
+sys.dont_write_bytecode = True  # stops Python making __pycache__ folders
+load_dotenv()  # reads the bot token from the .env file
 
-
-def read_env(path: Path = Path(__file__).with_name(".env")):
-    """Load KEY=value lines from .env into the environment (the file is git-ignored)."""
-    if not path.exists():
-        return
-    for line in path.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if line and not line.startswith("#") and "=" in line:
-            key, value = line.split("=", 1)
-            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+# Create the bot. It only uses slash commands like /ping.
+bot = commands.Bot(command_prefix=commands.when_mentioned, intents=discord.Intents.default())
 
 
-class AACBot(commands.Bot):
-    def __init__(self, guild_id: int | None = None):
-        # slash commands need no privileged intents
-        super().__init__(command_prefix=commands.when_mentioned, intents=discord.Intents.default())
-        self.guild_id = guild_id
-
-    async def setup_hook(self):
-        if self.guild_id:
-            # a test server gets new commands instantly; global sync can take up to an hour
-            guild = discord.Object(id=self.guild_id)
-            self.tree.copy_global_to(guild=guild)
-            synced = await self.tree.sync(guild=guild)
-        else:
-            synced = await self.tree.sync()
-        log.info("Synced %d slash command(s)", len(synced))
-
-    async def on_ready(self):
-        log.info("Logged in as %s (id %s) in %d server(s)", self.user, self.user.id, len(self.guilds))
+# Runs once when the bot starts: load the commands and send them to Discord.
+@bot.event
+async def setup_hook():
+    await bot.load_extension("commands.ping")
+    await bot.load_extension("commands.enemy")
+    await bot.tree.sync()
+    print("Commands loaded")
 
 
-def make_bot(guild_id: int | None = None) -> AACBot:
-    bot = AACBot(guild_id)
-
-    @bot.tree.command(name="ping", description="Check that the bot is online")
-    async def ping(interaction: discord.Interaction):
-        await interaction.response.send_message(f"Pong! The bot is online ({round(bot.latency * 1000)} ms).")
-
-    return bot
+# Runs when the bot is online.
+@bot.event
+async def on_ready():
+    print("Logged in as", bot.user)
 
 
-def main():
-    read_env()
-    token = os.environ.get("DISCORD_TOKEN")
-    if not token or token == "paste-your-bot-token-here":
-        raise SystemExit("DISCORD_TOKEN is missing. Copy .env.example to .env and paste your bot token in it.")
-    guild_id = os.environ.get("GUILD_ID")
-    make_bot(int(guild_id) if guild_id else None).run(token, root_logger=True)
-
-
-if __name__ == "__main__":
-    main()
+# Start the bot with the token from .env.
+bot.run(os.getenv("DISCORD_TOKEN"))
