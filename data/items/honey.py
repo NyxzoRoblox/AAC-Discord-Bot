@@ -1,0 +1,35 @@
+# Honey (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Honey)
+
+item = {
+    "name": "Honey",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Honey",
+    "categories": ["Material"],
+    "kind": "-",
+    "found_in": ["Forest", "Mines", "Dungeon", "Sewers"],
+    "obtaining": [
+        "Forest: Drop from Bee",
+        "Forest: Sold at Wanderer's Wares",
+        "Forest: Forest's Scavenge (Top Option)",
+        "Mines: Sold at Kobold Cove",
+        "Dungeon: Sold at The Silent Butcher",
+        "Sewer: Sold at Rattius and Rathaniel",
+    ],
+    "crafting_recipe": ["Cannot be Crafted."],
+    "used_for": [
+        "Honey Glazed Apple",
+        "Honey Glazed Carp",
+        "Honey Glazed Bee",
+        "Granny's Apple Pie",
+        "Goblin Feast",
+        "A Fantastical Dish",
+        "Honeyed Robes",
+        "Honey Glazed Chestplate",
+        "Honeyed Leggings",
+        "Stinger Pendant",
+        "Hivekin Toxin Vial",
+    ],
+    "effects": ["-"],
+    "usable_at_camp": "-",
+    "encounter": "-",
+    "note": "-",
+}

@@ -1,0 +1,36 @@
+# Bone Fragments (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Bone_Fragments)
+
+item = {
+    "name": "Bone Fragments",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Bone_Fragments",
+    "categories": ["Material"],
+    "kind": "-",
+    "found_in": ["Mines", "Dungeon", "Sewers"],
+    "obtaining": [
+        "Mines: Drop from Dwarven Skeleton (A Dark Tomb)",
+        "Mines: Dwarven Mines Scavenge (Top Option)",
+        "Dungeon: Drop from Zombie",
+        "Dungeon: Drop from Skeleton",
+        "Dungeon: Drop from Death Knight",
+        "Dungeon: Sold at The Silent Butcher",
+        "Dungeon: Dungeon's Scavenge (Top & Bottom Options)",
+        "Sewer: Drop from Skeleton",
+        "Sewer: Sewer's Scavenge (Bottom Option)",
+    ],
+    "crafting_recipe": ["Cannot be Crafted."],
+    "used_for": [
+        "Flask of the Thrallkeeper",
+        "Darkwind Bow",
+        "Draconic Ritual Mask",
+        "Litch's Skullcap",
+        "Deathspeaker Helmet",
+        "Boneplated Chestplate",
+        "Boneplated Leggings",
+        "Necrosis in a Bottle",
+        "Vial of Moonkin Toxin",
+    ],
+    "effects": ["-"],
+    "usable_at_camp": "-",
+    "encounter": "-",
+    "note": "-",
+}

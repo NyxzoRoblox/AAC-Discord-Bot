@@ -1,0 +1,38 @@
+# Vial of Vampire's Blood (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Vial_of_Vampire's_Blood)
+
+item = {
+    "name": "Vial of Vampire's Blood",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Vial_of_Vampire's_Blood",
+    "categories": ["Material", "Exclusive Item"],
+    "kind": "-",
+    "found_in": ["Dungeon"],
+    "obtaining": [
+        "Dungeon: Drop from Vampire",
+        "Dungeon: Drop from Aurelia, which appears in the Crimson Forge encounter",
+        "Dungeon: Drop from Aureliana, which appears in the Crimson Forge encounter",
+        "Dungeon: Drop from Felix, which appears in the An Ancient Envoy encounter",
+        "Dungeon: Drop from Faust, which appears in the An Ancient Envoy encounter",
+        "Dungeon: Sold at The Silent Butcher",
+        "Dungeon: Dungeon's Scavenge (Bottom Option)",
+    ],
+    "crafting_recipe": ["Cannot be Crafted."],
+    "used_for": [
+        "Vial of Magical Water",
+        "Flask of the Thrallkeeper",
+        "Healing Potion",
+        "Hemomancer Blade",
+        "Bloodlord's Maul",
+        "Casull",
+        "Ethereal Vestments",
+        "Gothic Padded Chestpiece",
+        "Ethereal Threads",
+        "Gothic Padded Leggings",
+        "Ethereal Soles",
+        "Gothic Padded Boots",
+        "Vial of Moonkin Toxin",
+    ],
+    "effects": ["-"],
+    "usable_at_camp": "-",
+    "encounter": "-",
+    "note": "-",
+}
