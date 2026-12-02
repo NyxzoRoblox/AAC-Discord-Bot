@@ -1,0 +1,30 @@
+# The Tavern Shop (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Shops)
+
+shop = {
+    "name": "The Tavern Shop",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Shops",
+    "area": "Timestream",
+    "items_sold": "-",
+    "price_multiplier": "-",
+    "guaranteed_items": "-",
+    "stock": [
+        "Cloth - 8 gold (weight 9999)",
+        "Leather Scrap - 8 gold (weight 9999)",
+        "Metal Scrap - 8 gold (weight 9999)",
+        "Honey - 19 gold (weight 9999)",
+        "Leaves - 3 gold (weight 9999)",
+        "Red Flower - 6 gold (weight 9999)",
+        "Spider Silk - 16 gold (weight 9999)",
+        "Carp - 8 gold (weight 9999)",
+        "Pixie Dust - 8 gold (weight 9999)",
+        "Goblin Steak - 11 gold (weight 9999)",
+        "Honey Glazed Apple - 24 gold (weight 9999)",
+        "Honey Glazed Bee - 32 gold (weight 9999)",
+        "Honey Glazed Carp - 28 gold (weight 9999)",
+        "Minor Energy Potion - 32 gold (weight 9999)",
+        "Minor Healing Potion - 32 gold (weight 9999)",
+        "Pine Concoction - 24 gold (weight 9999)",
+        "Hivekin Toxin Vial - 48 gold (weight 9999)",
+        "Vial of Fey Toxin - 40 gold (weight 9999)",
+    ],
+}
