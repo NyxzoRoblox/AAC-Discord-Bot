@@ -3,20 +3,14 @@ from discord import app_commands
 
 from data.item_list import item_list
 
-# All items the bot knows, looked up by their name in lowercase.
-# (The list of item files is in data/item_list.py.)
 items = {}
 for item in item_list:
     items[item["name"].lower()] = item
 
 
 def make_embed(item):
-    # Builds the Discord message box for one item.
     first_category = item["categories"][0]
 
-    # Colour: items with effects are green (positive), red (negative) or orange (mixed).
-    # Items without effects get a colour for their type: grey for materials,
-    # purple for souls, gold for exclusive items, teal for encounter items.
     if item["kind"] == "Positive":
         color = discord.Color.green()
     elif item["kind"] == "Negative":
@@ -57,7 +51,6 @@ def make_embed(item):
 
 
 async def setup(bot):
-    # The /item command.
     @bot.tree.command(name="item", description="Where to find an AAC item and what it's for")
     async def item(interaction: discord.Interaction, name: str):
         if name.lower() not in items:
@@ -66,13 +59,12 @@ async def setup(bot):
         found = items[name.lower()]
         await interaction.response.send_message(embed=make_embed(found))
 
-    # Name suggestions while the user is typing (Discord shows at most 25).
     @item.autocomplete("name")
     async def suggest_names(interaction: discord.Interaction, current: str):
         suggestions = []
         for found in items.values():
             if current.lower() in found["name"].lower():
                 suggestions.append(app_commands.Choice(name=found["name"], value=found["name"]))
-            if len(suggestions) == 25:
+            if len(suggestions) == 25:  # Discord shows at most 25
                 break
         return suggestions

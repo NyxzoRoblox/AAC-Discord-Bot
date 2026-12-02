@@ -3,15 +3,12 @@ from discord import app_commands
 
 from data.class_list import class_list
 
-# All classes and subclasses the bot knows, looked up by their name in lowercase.
-# (The list of class files is in data/class_list.py.)
 classes = {}
 for player_class in class_list:
     classes[player_class["name"].lower()] = player_class
 
 
 def ability_text(ability):
-    # One ability as a few short lines.
     text = ability["level"] + " | Energy: " + ability["cost"] + " | Cooldown: " + ability["cooldown"]
     text = text + "\nTarget: " + ability["target"]
     if ability["damage"] != "-":
@@ -26,9 +23,6 @@ def ability_text(ability):
 
 
 def make_embeds(player_class):
-    # Builds the Discord message boxes for one class.
-    # Big classes have lots of abilities, so they can need more than one box.
-
     embed = discord.Embed(title=player_class["name"], url=player_class["url"])
 
     embed.add_field(name="Type", value=player_class["kind"])
@@ -40,7 +34,6 @@ def make_embeds(player_class):
         embed.add_field(name="Base class", value=player_class["base_class"])
         embed.add_field(name="Trainer", value=player_class["trainer"])
 
-    # One section for each ability. When a box is full, start a new one.
     embeds = [embed]
     for ability in player_class["abilities"]:
         box = embeds[-1]
@@ -57,7 +50,6 @@ def make_embeds(player_class):
 
 
 async def setup(bot):
-    # The /class command.
     @bot.tree.command(name="class", description="Stats and abilities of an AAC class or subclass")
     async def class_command(interaction: discord.Interaction, name: str):
         if name.lower() not in classes:
@@ -69,13 +61,12 @@ async def setup(bot):
         for embed in embeds[1:]:
             await interaction.followup.send(embed=embed)
 
-    # Name suggestions while the user is typing (Discord shows at most 25).
     @class_command.autocomplete("name")
     async def suggest_names(interaction: discord.Interaction, current: str):
         suggestions = []
         for found in classes.values():
             if current.lower() in found["name"].lower():
                 suggestions.append(app_commands.Choice(name=found["name"], value=found["name"]))
-            if len(suggestions) == 25:
+            if len(suggestions) == 25:  # Discord shows at most 25
                 break
         return suggestions

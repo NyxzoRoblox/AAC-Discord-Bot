@@ -3,18 +3,14 @@ from discord import app_commands
 
 from data.enemy_list import enemy_list
 
-# All enemies the bot knows, looked up by their name in lowercase.
-# (The list of enemy files is in data/enemy_list.py.)
 enemies = {}
 for enemy in enemy_list:
     enemies[enemy["name"].lower()] = enemy
 
-# How many players each party size has.
 party_sizes = {"duo": 2, "trio": 3, "quad": 4, "squad": 5}
 
 
 def party_hp(solo_hp, players, extra):
-    # Works out HP for a bigger party.
     # Every player after the first adds "extra" HP (0.40 = 40%).
     # solo_hp can be one number "90" or a range "15-19".
     results = []
@@ -25,7 +21,6 @@ def party_hp(solo_hp, players, extra):
 
 
 def solo_chance(chance):
-    # Shows dodge or block chance, plus the solo value.
     # Solo play lowers it by 5% or to 2/3 of it, whichever is lower.
     if chance == "?" or chance == "???":
         return "Unknown"
@@ -43,11 +38,8 @@ def solo_chance(chance):
 
 
 def make_embed(enemy):
-    # Builds the Discord message box for one enemy.
     role = enemy["roles"][0]["role"]
 
-    # Colour: blue for normal enemies, yellow for trainers, purple for event/special,
-    # orange for mini-bosses and other enemies, red for everything else (bosses).
     if role == "Normal Enemy":
         color = discord.Color.blue()
     elif role == "Trainer":
@@ -63,7 +55,6 @@ def make_embed(enemy):
 
     embed = discord.Embed(title=enemy["name"], url=enemy["url"], color=color)
 
-    # HP: normal enemies get 40% more per extra player, everything else 70%.
     if role == "Normal Enemy":
         extra = 0.40
     else:
@@ -88,11 +79,9 @@ def make_embed(enemy):
     embed.add_field(name="Energy gain", value=enemy["energy_gain"])
     embed.add_field(name="Drops", value="\n".join(enemy["drops"]), inline=False)
 
-    # One section for each passive (always-on ability).
     for passive in enemy["passives"]:
         embed.add_field(name="Passive: " + passive["name"], value=passive["description"], inline=False)
 
-    # One section for each move.
     for move in enemy["moves"]:
         text = "Damage: " + move.get("damage", "-") + " " + move.get("type", "")
         text = text + "\nTarget: " + move["target"]
@@ -106,7 +95,6 @@ def make_embed(enemy):
 
 
 async def setup(bot):
-    # The /enemy command.
     @bot.tree.command(name="enemy", description="Stats and moves of an AAC enemy or boss")
     async def enemy(interaction: discord.Interaction, name: str):
         if name.lower() not in enemies:
@@ -115,13 +103,12 @@ async def setup(bot):
         found = enemies[name.lower()]
         await interaction.response.send_message(embed=make_embed(found))
 
-    # Name suggestions while the user is typing (Discord shows at most 25).
     @enemy.autocomplete("name")
     async def suggest_names(interaction: discord.Interaction, current: str):
         suggestions = []
         for found in enemies.values():
             if current.lower() in found["name"].lower():
                 suggestions.append(app_commands.Choice(name=found["name"], value=found["name"]))
-            if len(suggestions) == 25:
+            if len(suggestions) == 25:  # Discord shows at most 25
                 break
         return suggestions

@@ -3,8 +3,6 @@ from discord import app_commands
 
 from data.ability_list import ability_list
 
-# All damage abilities the bot knows, looked up by their name in lowercase.
-# (The list of ability files is in data/ability_list.py.)
 abilities = {}
 for ability in ability_list:
     abilities[ability["name"].lower()] = ability
@@ -20,11 +18,9 @@ def damage_per_hit(ability, stats):
 
 
 def make_embed(ability, stats):
-    # Builds the Discord message box with the worked-out damage.
     per_hit = damage_per_hit(ability, stats)
     crit = round(per_hit * 1.3, 1)  # base crit damage is 130%
 
-    # Text like "2% STR, 1% DEX" and "STR 50, DEX 20" for the stats this ability uses.
     scaling_text = ""
     stats_text = ""
     for stat in ability["scaling"]:
@@ -55,7 +51,6 @@ def make_embed(ability, stats):
 
 
 async def setup(bot):
-    # The /damage command: works out an ability's damage with your stats.
     @bot.tree.command(name="damage", description="Work out how much damage an AAC ability does with your stats")
     @app_commands.describe(ability="Ability name (start typing for suggestions)",
                            strength="Your STR", dexterity="Your DEX", intelligence="Your INT",
@@ -71,13 +66,12 @@ async def setup(bot):
         found = abilities[ability.lower()]
         await interaction.response.send_message(embed=make_embed(found, stats))
 
-    # Name suggestions while the user is typing (Discord shows at most 25).
     @damage.autocomplete("ability")
     async def suggest_names(interaction: discord.Interaction, current: str):
         suggestions = []
         for found in abilities.values():
             if current.lower() in found["name"].lower():
                 suggestions.append(app_commands.Choice(name=found["name"], value=found["name"]))
-            if len(suggestions) == 25:
+            if len(suggestions) == 25:  # Discord shows at most 25
                 break
         return suggestions
