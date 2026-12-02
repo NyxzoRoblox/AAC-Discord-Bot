@@ -37,6 +37,7 @@ async def setup_hook():
     await bot.load_extension("commands.shop")
     await bot.load_extension("commands.patch")
     await bot.load_extension("commands.wiki")
+    await bot.load_extension("commands.damage")
     await bot.tree.sync()
     print("Commands loaded")
 
