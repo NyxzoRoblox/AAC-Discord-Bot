@@ -3,7 +3,6 @@
 enemy = {
     "name": "Aion, Son of the World Tree",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Aion",
-    "caption": "Be honest, you didn't read the lore, you don't know why he's called that.",
     "roles": [
         {
             "area": "Timestream Event",

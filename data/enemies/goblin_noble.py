@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin Noble",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Noble",
-    "caption": "The goblin aristocracy has arrived",
     "roles": [
         {
             "area": "Forest",

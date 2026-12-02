@@ -3,7 +3,6 @@
 enemy = {
     "name": "Herald of The Void",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Herald_of_The_Void",
-    "caption": "A face only a mother could love",
     "roles": [
         {
             "area": "Dungeon",

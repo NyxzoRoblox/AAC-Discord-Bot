@@ -3,7 +3,6 @@
 enemy = {
     "name": "Bone Drake",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bone_Drake",
-    "caption": "\\*annoying wailing noises bro like im begging to get murked*",
     "roles": [
         {
             "area": "Dungeon",

@@ -4,7 +4,6 @@ player_class = {
     "name": "Gloom Stalker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Gloom_Stalker",
     "kind": "Subclass",
-    "caption": "Guess this is the end.\" He grabs his bow. He says \"Shrouded, Rain of arrows.\" - Sora",
     "main_stats": "DEX, INT",
     "starter_weapon": "Simple Bow",
     "base_class": "Ranger",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Arcane Shot",
             "level": "Lv 4",
-            "description": "Fire a powerful arrow imbued with arcane energy, dealing considerable force damage and placing a Hunter's Mark.",
             "damage": "10 Force",
             "scaling": "1.5% DEX, 2% INT",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Umbral Shroud",
             "level": "Lv 6",
-            "description": "Shroud yourself in potent arcane energy, granting you stealth and empowering your attacks.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Soulrend Arrow",
             "level": "Lv 8",
-            "description": "Fire an arrow that cleaves through enemies spirits, shattering their resistance to force damage.",
             "damage": "14.5 Force",
             "scaling": "1.5% DEX, 2.25% INT",
             "cost": "3",

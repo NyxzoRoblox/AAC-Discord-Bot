@@ -4,7 +4,6 @@ player_class = {
     "name": "Drifter",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Drifter_(Subclass)",
     "kind": "Subclass",
-    "caption": "It would be REALLY funny if Drifter had an AK-47.",
     "main_stats": "DEX/LCK",
     "starter_weapon": "Drifter's Revolver",
     "base_class": "Rogue",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Fire",
             "level": "Lv 1",
-            "description": "Fire with your firearm to deal moderate damage.",
             "damage": "6.5 Physical",
             "scaling": "2% DEX, 1.5% LCK",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Pocket Sand",
             "level": "Lv 1",
-            "description": "Toss a handful of sand into your enemies eyes, blinding and causing considerable harm to them.",
             "damage": "8 Physical",
             "scaling": "1.5% DEX, 2.5% LCK",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Load Up",
             "level": "Lv 3",
-            "description": "Load your weapon and hone your focus in on eliminating your enemies gaining increased dodge change and crit chance for a few turns.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Lay Them Low",
             "level": "Lv 4",
-            "description": "Fire a barrage of bullets at an opponent.",
             "damage": "5.5x3 Physical",
             "scaling": "2% DEX, 1.5% LCK",
             "cost": "3",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "High Noon",
             "level": "Lv 6",
-            "description": "Ready yourself to duel your opponents, granting attacks against them by any ally to gain additional crit chance. Killing an enemy with bounty drops extra gold.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Scatter Shot",
             "level": "Lv 8",
-            "description": "Fire two quick shots that quickly disperse, hitting all enemies.",
             "damage": "4.5x2 Physical",
             "scaling": "1.25% DEX, 1% LCK",
             "cost": "2",

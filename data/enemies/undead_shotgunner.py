@@ -3,7 +3,6 @@
 enemy = {
     "name": "Undead Shotgunner",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Undead_Shotgunner",
-    "caption": "That's not how shotguns work",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Visage of the Operator",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Visage_of_the_Operator",
-    "caption": "Useless bumm",
     "roles": [
         {
             "area": "Sewers",

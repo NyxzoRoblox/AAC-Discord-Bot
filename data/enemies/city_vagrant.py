@@ -3,7 +3,6 @@
 enemy = {
     "name": "City Vagrant",
     "url": "https://anaveragecampaign.miraheze.org/wiki/City_Vagrant",
-    "caption": "literally just a beggar",
     "roles": [
         {
             "area": "Timestream Event",

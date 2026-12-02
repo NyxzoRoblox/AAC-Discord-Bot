@@ -3,7 +3,6 @@
 enemy = {
     "name": "Plant Demon",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Plant_Demon",
-    "caption": "Is not a real thing",
     "roles": [
         {
             "area": "Forest - A Verdant Glade",

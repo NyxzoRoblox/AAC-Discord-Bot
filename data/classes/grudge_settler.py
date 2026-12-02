@@ -4,7 +4,6 @@ player_class = {
     "name": "Grudge Settler",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Grudge_Settler",
     "kind": "Subclass",
-    "caption": "\"hammer bonk\" proceeds to destroy the entire sewers",
     "main_stats": "STR & CON",
     "starter_weapon": "Pyrrhite Maul",
     "base_class": "Warrior",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Mark the Wicked",
             "level": "Lv 1",
-            "description": "Grant the wicked one the mark of a grudge bearer.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Settle the Score",
             "level": "Lv 3",
-            "description": "Rush your enemy swinging at them with prejudice.",
             "damage": "13 Fire",
             "scaling": "1.5% STR, 0.5% CON",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Overheat",
             "level": "Lv 4",
-            "description": "A quick attack that ignites your hammer, setting you and your target ablaze.",
             "damage": "7 Fire",
             "scaling": "2.5% STR, 1% CON",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Underking's Judgement",
             "level": "Lv 6",
-            "description": "Slam your hammer down on an enemy, marking them as a grudge bearer by the jurisdiction of the underking, and firing yourself up into steaming rage.",
             "damage": "20 Fire",
             "scaling": "2% STR, 1% CON",
             "cost": "4",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Whispers of the Forge",
             "level": "Lv 8",
-            "description": "Imbued yourself with the burning might of the underkings forges. Granting physical, fire, and burning attacks a flaming boost in power in exchange for lighting yourself ablaze.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",

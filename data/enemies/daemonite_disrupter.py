@@ -3,7 +3,6 @@
 enemy = {
     "name": "Daemonite Disrupter",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Daemonite_Disrupter",
-    "caption": "Say cheese!",
     "roles": [
         {
             "area": "Timestream Event",

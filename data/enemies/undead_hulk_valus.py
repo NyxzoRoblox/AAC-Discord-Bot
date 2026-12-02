@@ -3,7 +3,6 @@
 enemy = {
     "name": "Undead Hulk Valus",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Undead_Hulk_Valus",
-    "caption": "He's triple your size, who even made his clothes?",
     "roles": [
         {
             "area": "Dungeon",

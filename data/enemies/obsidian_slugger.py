@@ -3,7 +3,6 @@
 enemy = {
     "name": "Obsidian Slugger",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Obsidian_Slugger",
-    "caption": "That's NOT how mafia works.",
     "roles": [
         {
             "area": "Dungeon",

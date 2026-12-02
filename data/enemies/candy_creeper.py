@@ -3,7 +3,6 @@
 enemy = {
     "name": "Candy Creeper",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Candy_Creeper",
-    "caption": "\"Pixie ate too much candy\"",
     "roles": [
         {
             "area": "Hallow Street",

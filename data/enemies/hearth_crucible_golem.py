@@ -3,7 +3,6 @@
 enemy = {
     "name": "Hearth Crucible Golem",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Hearth_Crucible_Golem",
-    "caption": "I have a solution to your health bar",
     "roles": [
         {
             "area": "Mines",

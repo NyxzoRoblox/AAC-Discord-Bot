@@ -3,7 +3,6 @@
 enemy = {
     "name": "Slayer Captain Thorgrim Ironhammer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Slayer_Captain_Thorgrim_Ironhammer",
-    "caption": "“Bro settled the grudge with arson”",
     "roles": [
         {
             "area": "Mines",

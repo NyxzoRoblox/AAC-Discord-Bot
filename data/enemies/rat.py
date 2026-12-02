@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rat",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rat",
-    "caption": "why does he have a health bar",
     "roles": [
         {
             "area": "Forest",

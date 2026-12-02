@@ -3,7 +3,6 @@
 enemy = {
     "name": "Clockwork Daemonite",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Clockwork_Daemonite",
-    "caption": "Verify your clock",
     "roles": [
         {
             "area": "Timestream Event",

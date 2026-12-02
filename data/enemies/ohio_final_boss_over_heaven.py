@@ -3,7 +3,6 @@
 enemy = {
     "name": "Ohio Final Boss Over Heaven",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Ohio_Final_Boss",
-    "caption": "The only fun sustain check in the game.",
     "roles": [
         {
             "area": "Thiacdemo Dungeon",

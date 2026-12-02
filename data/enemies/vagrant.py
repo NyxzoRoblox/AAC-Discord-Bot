@@ -3,7 +3,6 @@
 enemy = {
     "name": "Vagrant",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Vagrant",
-    "caption": "fighting style is called “I need money”",
     "roles": [
         {
             "area": "Sewers",

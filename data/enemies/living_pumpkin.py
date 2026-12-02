@@ -3,7 +3,6 @@
 enemy = {
     "name": "Living Pumpkin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Living_Pumpkin",
-    "caption": "\"Watch out I have a Scary Face\"",
     "roles": [
         {
             "area": "Hallow Street and in Gourdfire fight (2+ Players)",

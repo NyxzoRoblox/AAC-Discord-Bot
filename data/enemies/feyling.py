@@ -3,7 +3,6 @@
 enemy = {
     "name": "Feyling",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Feyling",
-    "caption": "Local fairy discovers terrorism",
     "roles": [
         {
             "area": "Forest",

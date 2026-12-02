@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rookie Enforcer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rookie_Enforcer",
-    "caption": "enforces you",
     "roles": [
         {
             "area": "Timestream Event",

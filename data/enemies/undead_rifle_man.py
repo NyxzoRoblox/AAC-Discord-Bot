@@ -3,7 +3,6 @@
 enemy = {
     "name": "Undead Rifle Man",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Undead_Rifle_Man",
-    "caption": "Still knows how to use a gun",
     "roles": [
         {
             "area": "Dungeon",

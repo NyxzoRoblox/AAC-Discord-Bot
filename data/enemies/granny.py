@@ -3,7 +3,6 @@
 enemy = {
     "name": "Granny",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Granny",
-    "caption": "Your ass is getting sent to the retirement home",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Drakai Stalker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Drakai_Stalker",
-    "caption": "If they use daggers, what exactly was Gloom Stalker named after?",
     "roles": [
         {
             "area": "Timestream Event",

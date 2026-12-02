@@ -4,7 +4,6 @@ player_class = {
     "name": "Priest",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Priest",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "FTH",
     "starter_weapon": "Simple Tome",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Cure Light Wounds",
             "level": "Lv 1",
-            "description": "Call upon divine power to heal wounds.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Bane",
             "level": "Lv 3",
-            "description": "Rebuke an enemy baning their soul harming them and opening them up to further damage.",
             "damage": "13 Dark Damage",
             "scaling": "2.5% FTH",
             "cost": "3",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Holy Imbue",
             "level": "Lv 5",
-            "description": "A holy blessing reducing damage taken.",
             "damage": "-",
             "scaling": "-",
             "cost": "2",

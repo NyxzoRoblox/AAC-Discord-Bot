@@ -3,7 +3,6 @@
 enemy = {
     "name": "Yvonne",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Yvons",
-    "caption": "Okay... you're not as bad as I expected.",
     "roles": [
         {
             "area": "Yvons' Room",

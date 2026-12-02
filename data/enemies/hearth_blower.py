@@ -3,7 +3,6 @@
 enemy = {
     "name": "Hearth Blower",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Hearth_Blower",
-    "caption": "Let me cook bro.",
     "roles": [
         {
             "area": "Mines",

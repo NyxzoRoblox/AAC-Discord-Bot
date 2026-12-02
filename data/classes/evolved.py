@@ -4,7 +4,6 @@ player_class = {
     "name": "Evolved",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Evolved",
     "kind": "Subclass",
-    "caption": "\"Self Embodiment Self Embodiment Self Embodiment\"",
     "main_stats": "DEX (Primary), STR (Secondary)",
     "starter_weapon": "Simple Gauntlets",
     "base_class": "Brawler",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Sweep",
             "level": "Lv 1",
-            "description": "Sweep the leg damaging opponents and reducing their chance to dodge.",
             "damage": "10 Physical",
             "scaling": "1.5% STR, 1.5% DEX",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Barrage",
             "level": "Lv 3",
-            "description": "A burst of fist attacks.",
             "damage": "5x3 Physical",
             "scaling": "1.25% STR, 1.25% DEX",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Sweep",
             "level": "Lv 1",
-            "description": "Sweep the leg damaging opponents and reducing their chance to dodge.",
             "damage": "10.5 Physical",
             "scaling": "1.5% STR, 1.75% DEX",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Barrage",
             "level": "Lv 3",
-            "description": "A burst of fist attacks.",
             "damage": "5.3x3 Physical",
             "scaling": "1.25% STR, 1.5% DEX",
             "cost": "2",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Self-Embodiment",
             "level": "Lv 1",
-            "description": "Sacrfice your health to evolve faster. When evolved, this move heals your health but makes you vulnerable and inflicts Toxin X.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Feral Assailant",
             "level": "Lv 3",
-            "description": "Release two quick swipes inflicting toxins and dealing ramping damage based on poisons applied to a target. When evolved, this moves hits 3 extra times.",
             "damage": "9x2 Physical",
             "scaling": "1% STR, 1.5% DEX",
             "cost": "3",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Devour",
             "level": "Lv 6",
-            "description": "A low damaging attack that deals more damage when the opponent has lower health. Upon defeating 3 enemies with this skill, gain a stat point. Can't stack on summoned creatures.",
             "damage": "6 Physical",
             "scaling": "1% STR, 2% DEX",
             "cost": "1",
@@ -98,7 +90,6 @@ player_class = {
         {
             "name": "Sucker Punch",
             "level": "Lv 8",
-            "description": "A low damaging attack that taunts your target, goading them in for a counterattack.",
             "damage": "5 Physical",
             "scaling": "1.5% STR, 3% DEX",
             "cost": "2",
@@ -110,7 +101,6 @@ player_class = {
         {
             "name": "Counter: Twitching Blitz",
             "level": "-",
-            "description": "-",
             "damage": "7 Physical",
             "scaling": "0.5% STR, 1% DEX",
             "cost": "-",
@@ -124,7 +114,6 @@ player_class = {
         {
             "name": "Self-Embodiment",
             "level": "Lv 1",
-            "description": "Sacrfice your health to evolve faster. When evolved, this move heals your health but makes you vulnerable and inflicts Toxin X.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -136,7 +125,6 @@ player_class = {
         {
             "name": "Feral Assailant",
             "level": "Lv 3",
-            "description": "Release two quick swipes inflicting toxins and dealing ramping damage based on poisons applied to a target. When evolved, this move hits 3 extra times.",
             "damage": "4.5x5 Physical",
             "scaling": "1% STR, 1.5% DEX",
             "cost": "3",
@@ -148,7 +136,6 @@ player_class = {
         {
             "name": "Devour",
             "level": "Lv 6",
-            "description": "A low damaging attack that deals more damage when the opponent has lower health. Upon defeating 3 enemies with this skill, gain a stat point. Can't stack on summoned creatures.",
             "damage": "8 Physical",
             "scaling": "1% STR, 2% DEX",
             "cost": "1",
@@ -160,7 +147,6 @@ player_class = {
         {
             "name": "Sucker Punch",
             "level": "Lv 8",
-            "description": "A low damaging attack that taunts your target, goading them in for a counterattack.",
             "damage": "5 Physical",
             "scaling": "1.5% STR, 3% DEX",
             "cost": "2",
@@ -172,7 +158,6 @@ player_class = {
         {
             "name": "Counter: Twitching Blitz",
             "level": "-",
-            "description": "-",
             "damage": "10 Physical",
             "scaling": "0.5% STR, 1.25% DEX",
             "cost": "-",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Cauldling",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Cauldling",
-    "caption": "\"I'm Cauldro's favorite\"",
     "roles": [
         {
             "area": "Pumpkin Road and summoned by Cauldro, Lord of Hallows'Eve",

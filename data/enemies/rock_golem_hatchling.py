@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rock Golem Hatchling",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rock_Golem_Hatchling",
-    "caption": "ROCK SOLID",
     "roles": [
         {
             "area": "Mines",

@@ -4,7 +4,6 @@ player_class = {
     "name": "Bloodkin Warlock",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bloodkin_Warlock",
     "kind": "Subclass",
-    "caption": "The kit has lifesteal... But Bleed takes that away.",
     "main_stats": "INT",
     "starter_weapon": "Simple Staff",
     "base_class": "Mage",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Gore Shrapnel",
             "level": "Lv 1",
-            "description": "Cast forth blood spikes, bleeding enemies and causing attacks against them to steal their life force.",
             "damage": "10 Force",
             "scaling": "1.85% INT, 1.5% CHA",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Bloodkin Hex",
             "level": "Lv 3",
-            "description": "Cast forth a dark hex empowered by blood, thrashing an opponents defenses for 3 turns.",
             "damage": "14 Force",
             "scaling": "1.75% INT, 1.25% CHA",
             "cost": "3",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Sanguine Surge",
             "level": "Lv 6",
-            "description": "Call upon the latent power coursing through the blood in your veins, granting your power for a price.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",

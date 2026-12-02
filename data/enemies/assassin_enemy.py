@@ -3,7 +3,6 @@
 enemy = {
     "name": "Assassin (Enemy)",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Assassin",
-    "caption": "\"Hey kid, want some lettuce?\"",
     "roles": [
         {
             "area": "Forest",

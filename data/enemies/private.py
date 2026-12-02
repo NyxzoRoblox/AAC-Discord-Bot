@@ -3,7 +3,6 @@
 enemy = {
     "name": "Private",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Private",
-    "caption": "Crikey!",
     "roles": [
         {
             "area": "Sewers",

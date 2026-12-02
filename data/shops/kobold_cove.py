@@ -1,0 +1,33 @@
+# Kobold Cove (from the AAC Wiki: https://anaveragecampaign.miraheze.org/wiki/Kobold_Cove)
+
+shop = {
+    "name": "Kobold Cove",
+    "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Cove",
+    "area": "Dwarven Mine",
+    "items_sold": "10–12",
+    "price_multiplier": "2–2.5",
+    "guaranteed_items": "-",
+    "stock": [
+        "Minor Healing Potion - 40-50 gold (weight 10)",
+        "Minor Energy Potion - 40-50 gold (weight 10)",
+        "Tome of Crystals - 80-100 gold (weight 7)",
+        "Pyrrhite Bar - 16-20 gold (weight 7)",
+        "Black Powder - 20-25 gold (weight 6)",
+        "Spell Scroll: Dance of Light - 80-100 gold (weight 6)",
+        "Glass Vial - 20-25 gold (weight 5)",
+        "Gemstone Staff - 60-75 gold (weight 5)",
+        "Bat Wing - 30-37.5 gold (weight 5)",
+        "Stray Wires - 24-30 gold (weight 5)",
+        "Dragon Slayer - 100-125 gold (weight 4)",
+        "Dirk - 36-45 gold (weight 4)",
+        "Vial of Oil - 30-37.5 gold (weight 4)",
+        "Spell Scroll: Magic Missile - 50-62.5 gold (weight 4)",
+        "Wizard Hat - 50-62.5 gold (weight 3)",
+        "Honey - 24-30 gold (weight 3)",
+        "Stinger - 20-25 gold (weight 3)",
+        "Spider Silk - 20-25 gold (weight 3)",
+        "Rock Fragments - 4-5 gold (weight 3)",
+        "Metal Scrap - 10-12.5 gold (weight 3)",
+        "Spell Scroll: Incineration - 50-62.5 gold (weight 1)",
+    ],
+}

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kowaslki",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kowalski",
-    "caption": "Kowalski, analysis!",
     "roles": [
         {
             "area": "Sewers",

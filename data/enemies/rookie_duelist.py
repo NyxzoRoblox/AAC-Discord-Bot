@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rookie Duelist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rookie_Duelist",
-    "caption": "shanks you",
     "roles": [
         {
             "area": "Timestream Event",

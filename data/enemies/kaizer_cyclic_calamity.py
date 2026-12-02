@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kaizer, Cyclic Calamity",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kaizer",
-    "caption": "I, Kaizer, declare upon my honor: this lance shall end that hollow, juvenile dream!",
     "roles": [
         {
             "area": "?",

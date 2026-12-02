@@ -3,7 +3,6 @@
 enemy = {
     "name": "Dwarven Blaster",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Dwarven_Blaster",
-    "caption": "BOOM! You're on fire now.",
     "roles": [
         {
             "area": "Forest",

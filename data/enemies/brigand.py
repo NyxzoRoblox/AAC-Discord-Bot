@@ -3,7 +3,6 @@
 enemy = {
     "name": "Brigand",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Brigand",
-    "caption": "Why are they all bald?",
     "roles": [
         {
             "area": "Timestream Event",

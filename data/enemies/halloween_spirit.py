@@ -3,7 +3,6 @@
 enemy = {
     "name": "Halloween Spirit",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Halloween_Spirit",
-    "caption": "\"Booo!\"",
     "roles": [
         {
             "area": "Hallow Street and at Spooky Science",

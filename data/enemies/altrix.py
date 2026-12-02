@@ -3,7 +3,6 @@
 enemy = {
     "name": "Altrix",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Altrix",
-    "caption": "No, I'm not making a catboy joke",
     "roles": [
         {
             "area": "Dungeon",

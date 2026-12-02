@@ -3,7 +3,6 @@
 enemy = {
     "name": "Gourdfire",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Gourdfire",
-    "caption": "i am pumpkin man with fire powers",
     "roles": [
         {
             "area": "Pumpkin Road",

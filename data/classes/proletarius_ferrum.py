@@ -4,7 +4,6 @@ player_class = {
     "name": "Proletarius Ferrum",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Proletarius_Ferrum",
     "kind": "Subclass",
-    "caption": "-",
     "main_stats": "INT, CHA, LCK, STR, DEX",
     "starter_weapon": "-",
     "base_class": "Bloodkin Warlock",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Crimson Split",
             "level": "-",
-            "description": "N/A.",
             "damage": "12 Dark",
             "scaling": "2% STR, 1% INT, 1.5% CHA",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Blood Warden",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Harvester",
             "level": "-",
-            "description": "N/A.",
             "damage": "7 Dark",
             "scaling": "3% DEX, 2% INT, 2.5% CHA",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Crimson Hook",
             "level": "-",
-            "description": "N/A.",
             "damage": "4.5x2 Dark",
             "scaling": "2.5% DEX, 1.5% INT, 2% CHA",
             "cost": "2",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Corpse Collector",
             "level": "-",
-            "description": "N/A.",
             "damage": "9x2 Physical",
             "scaling": "0.75% INT, 1% CHA, 1.25% LCK",
             "cost": "2",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Iron Moon's Wake",
             "level": "-",
-            "description": "N/A.",
             "damage": "5x3 Dark",
             "scaling": "0.75% INT, 1% CHA, 1.25% LCK",
             "cost": "4",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Bloodtinge",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",

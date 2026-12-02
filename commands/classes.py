@@ -22,8 +22,6 @@ def ability_text(ability):
         text = text + "\nEffects: " + ability["effects"]
     if ability["other"] != ["-"]:
         text = text + "\n" + "\n".join(ability["other"])
-    if ability["description"] != "-":
-        text = text + "\n*" + ability["description"] + "*"
     return text[:1024]  # Discord allows 1024 letters per section
 
 

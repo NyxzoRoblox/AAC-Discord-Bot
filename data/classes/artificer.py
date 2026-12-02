@@ -4,7 +4,6 @@ player_class = {
     "name": "Artificer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Artificer",
     "kind": "Subclass",
-    "caption": "-",
     "main_stats": "INT and one secondary stat of your choosing",
     "starter_weapon": "Simple Staff / Pyrrhite Revolver",
     "base_class": "Mage",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Craft Turret",
             "level": "Lv 1",
-            "description": "Craft a mighty turret to blow your enemies away! Additional effects for each stat besides INT at 25 or above!",
             "damage": "-",
             "scaling": "-",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Project Barrier",
             "level": "Lv 6",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Artificer Infusion",
             "level": "Lv 8",
-            "description": "Infuse an ally with a bonus to various elemental damages for 3 turns. An Infusion is permanent and changes the outgoing damage of all abilities as well Underking's Foot's effects if applied on an Artificer's Turret.",
             "damage": "-",
             "scaling": "-",
             "cost": "X",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Arcane Infusion",
             "level": "-",
-            "description": "An infusion that bolsters Force damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Shocking Infusion",
             "level": "-",
-            "description": "An infusion that bolsters Lightning damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Blazing Infusion",
             "level": "-",
-            "description": "An infusion that bolsters Fire damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Turret",
             "level": "-",
-            "description": "Craft a mighty turret to blow your enemies away! Additional effects for each stat besides INT at 25 or above!",
             "damage": "-",
             "scaling": "1% CON, 0.85% INT, 0.4% STR/DEX/FTH/CHA/LCK",
             "cost": "2",
@@ -101,7 +93,6 @@ player_class = {
         {
             "name": "Heavy Slug",
             "level": "Lv 1",
-            "description": "N/A.",
             "damage": "5 Physical",
             "scaling": "2.5% INT",
             "cost": "0",
@@ -113,7 +104,6 @@ player_class = {
         {
             "name": "Reconstruction",
             "level": "Lv 1",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -125,7 +115,6 @@ player_class = {
         {
             "name": "Artillery Barrage",
             "level": "Lv 5",
-            "description": "N/A.",
             "damage": "3.3x3 Physical",
             "scaling": "1.25% INT",
             "cost": "3",
@@ -137,7 +126,6 @@ player_class = {
         {
             "name": "Steamed Power",
             "level": "Lv 6",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -149,7 +137,6 @@ player_class = {
         {
             "name": "Underking's Foot",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "17 Physical",
             "scaling": "2.5% INT",
             "cost": "4",
@@ -161,7 +148,6 @@ player_class = {
         {
             "name": "Underking's Foot (Blazing)",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "17 Fire",
             "scaling": "2.5% INT",
             "cost": "4",
@@ -173,7 +159,6 @@ player_class = {
         {
             "name": "Underking's Foot (Arcane)",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "17 Force",
             "scaling": "2.5% INT",
             "cost": "4",
@@ -185,7 +170,6 @@ player_class = {
         {
             "name": "Underking's Foot (Shocking)",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "17 Lightning",
             "scaling": "2.5% INT",
             "cost": "4",
@@ -197,7 +181,6 @@ player_class = {
         {
             "name": "Underking's Foot (Holy)",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "17 Holy",
             "scaling": "2.5% INT, 1.5% FTH",
             "cost": "4",
@@ -209,7 +192,6 @@ player_class = {
         {
             "name": "Shrapnel Blast",
             "level": "STR",
-            "description": "-",
             "damage": "4 Fire",
             "scaling": "2% STR, 1.5% INT",
             "cost": "1",
@@ -221,7 +203,6 @@ player_class = {
         {
             "name": "Snipe",
             "level": "DEX",
-            "description": "-",
             "damage": "13.5 Physical",
             "scaling": "2.5% DEX, 2% INT",
             "cost": "3",
@@ -233,7 +214,6 @@ player_class = {
         {
             "name": "PASSIVE",
             "level": "CON",
-            "description": "-",
             "damage": "-",
             "scaling": "-",
             "cost": "-",
@@ -245,7 +225,6 @@ player_class = {
         {
             "name": "Holy Infusion",
             "level": "FTH",
-            "description": "An infusion that bolsters grants the turret Holy damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -257,7 +236,6 @@ player_class = {
         {
             "name": "PASSIVE",
             "level": "CHA",
-            "description": "-",
             "damage": "-",
             "scaling": "-",
             "cost": "-",
@@ -269,7 +247,6 @@ player_class = {
         {
             "name": "Overclock",
             "level": "LCK",
-            "description": "-",
             "damage": "14 Fire",
             "scaling": "2.25% LCK, 1.75% INT",
             "cost": "2",

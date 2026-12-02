@@ -3,7 +3,6 @@
 enemy = {
     "name": "Yordini",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Yordini",
-    "caption": "My bard does NOT do all this",
     "roles": [
         {
             "area": "Forest",

@@ -83,7 +83,14 @@ def make_embed(enemy):
     embed.add_field(name="Initiative", value=enemy["initiative"])
     embed.add_field(name="Dodge", value=solo_chance(enemy["dodge_chance"]))
     embed.add_field(name="Block", value=solo_chance(enemy["block_chance"]))
+    embed.add_field(name="Type", value=enemy["enemy_type"])
+    embed.add_field(name="Crit (chance / damage)", value=enemy["crit_chance"] + " / " + enemy["crit_damage"])
+    embed.add_field(name="Energy gain", value=enemy["energy_gain"])
     embed.add_field(name="Drops", value="\n".join(enemy["drops"]), inline=False)
+
+    # One section for each passive (always-on ability).
+    for passive in enemy["passives"]:
+        embed.add_field(name="Passive: " + passive["name"], value=passive["description"], inline=False)
 
     # One section for each move.
     for move in enemy["moves"]:

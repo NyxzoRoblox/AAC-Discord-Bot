@@ -4,7 +4,6 @@ player_class = {
     "name": "Assassin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Assassin_(Subclass)",
     "kind": "Subclass",
-    "caption": "I have a legal and moral obligation to give you cancer.",
     "main_stats": "DEX/LCK",
     "starter_weapon": "Simple Dagger",
     "base_class": "Rogue",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Backstab",
             "level": "Lv 1",
-            "description": "An attack from an unforeseen angle, delivering swift death to enemies.",
             "damage": "12 Physical",
             "scaling": "2% DEX, 1% LCK",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Knife Throw",
             "level": "Lv 4",
-            "description": "Throw your blades outward striking enmies and inciting bleed onto them.",
             "damage": "5 Physical",
             "scaling": "1.5% DEX, 1% LCK",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Vicious Attack",
             "level": "Lv 6",
-            "description": "Leap into the air, slashing at an enemy, targeting their open wounds, dealing damage based on bleed stacks.",
             "damage": "8x2 Physical",
             "scaling": "1.5% DEX, 1.25% LCK",
             "cost": "3",

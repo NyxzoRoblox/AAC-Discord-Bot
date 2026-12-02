@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Duelist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Duelist",
-    "caption": "tips fedora",
     "roles": [
         {
             "area": "Timestream Event",

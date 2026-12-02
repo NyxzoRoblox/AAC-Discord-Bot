@@ -3,7 +3,6 @@
 enemy = {
     "name": "Faust",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Faust",
-    "caption": "Faust knows all outcomes.",
     "roles": [
         {
             "area": "Dungeon",

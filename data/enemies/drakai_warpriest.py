@@ -3,7 +3,6 @@
 enemy = {
     "name": "Drakai Warpriest",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Drakai_Warpriest",
-    "caption": "No cooldown heals",
     "roles": [
         {
             "area": "Timestream Event",

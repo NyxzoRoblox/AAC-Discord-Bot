@@ -4,7 +4,6 @@ player_class = {
     "name": "Warrior",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Warrior",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "STR/CON",
     "starter_weapon": "Simple Sword",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Strike",
             "level": "Lv 1",
-            "description": "A simple punch that deals moderate damage.",
             "damage": "6 Physical",
             "scaling": "2% STR, 1% DEX",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Cross Slash",
             "level": "Lv 1",
-            "description": "Unleash 2 devastating slashes.",
             "damage": "8x2 Physical",
             "scaling": "1.2% STR",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Taunt",
             "level": "Lv 3",
-            "description": "Goad an enemy into attacking you for a short period of time.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Rally",
             "level": "Lv 5",
-            "description": "Rally the party decreasing damage taken and increasing damage dealt.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",

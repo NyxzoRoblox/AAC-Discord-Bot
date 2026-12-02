@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rock Golem Alpha",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rock_Golem_Alpha",
-    "caption": "ÜN ÜN ÜN 𓀂𓀇𓀉𓀍𓀠𓁀𓁂𓀱𓁉𓀿𓀪𓁶𓂧𓂮\nÜN ÜN ÜN",
     "roles": [
         {
             "area": "Mines",

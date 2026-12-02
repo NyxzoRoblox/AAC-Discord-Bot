@@ -3,7 +3,6 @@
 enemy = {
     "name": "Mafioso",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mafioso",
-    "caption": "Why is the Italian mafia in my fantasy game?",
     "roles": [
         {
             "area": "Dungeon",

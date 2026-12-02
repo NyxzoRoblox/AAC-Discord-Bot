@@ -4,7 +4,6 @@ player_class = {
     "name": "Bard of Whispers",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bard_of_Whispers",
     "kind": "Subclass",
-    "caption": "\"theres a catboy?\" \"Whisper\" \"Whisper trainer\" \"Bard of *Whispers* Trainer\" \"the bard of whispers\" - EchoXIV, Kato, KIND_dagod1, Yvons and tediosity",
     "main_stats": "CHA, INT",
     "starter_weapon": "Simple Lute",
     "base_class": "Bard",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Bardic Inspiration - Whisper",
             "level": "Lv 1",
-            "description": "Inspire an ally with your psychic power, causing their next attack to have a chunk of damage replicated as Psychic damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -28,7 +26,6 @@ player_class = {
         {
             "name": "Ballad of Dread",
             "level": "Lv 4",
-            "description": "Perform the ballad of dread increasing ally Psychic Damage dealt and decreases enemy damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -40,7 +37,6 @@ player_class = {
         {
             "name": "Dissonant Whispers",
             "level": "Lv 4",
-            "description": "N/A.",
             "damage": "9 Psychic",
             "scaling": "1.25% INT, 2.5% CHA",
             "cost": "2",
@@ -52,7 +48,6 @@ player_class = {
         {
             "name": "Screeching Chord",
             "level": "Lv 6",
-            "description": "N/A.",
             "damage": "3.5 Thunder",
             "scaling": "1.5% INT, 2% CHA",
             "cost": "1",
@@ -64,7 +59,6 @@ player_class = {
         {
             "name": "Words of Terror",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "18 Psychic",
             "scaling": "1.75% INT, 2.25% CHA",
             "cost": "4",

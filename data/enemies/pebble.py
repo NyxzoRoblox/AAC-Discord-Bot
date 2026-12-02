@@ -3,7 +3,6 @@
 enemy = {
     "name": "Pebble",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Pebble",
-    "caption": "Why does a ROCK out of everyone have beef with us?",
     "roles": [
         {
             "area": "Forest",

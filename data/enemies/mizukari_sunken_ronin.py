@@ -3,7 +3,6 @@
 enemy = {
     "name": "Mizukari, Sunken Ronin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mizukari",
-    "caption": "While you were out partying, I studied The Blade",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Brigand Shieldbreaker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Brigand_Shieldbreaker",
-    "caption": "Why don't we get an axe?",
     "roles": [
         {
             "area": "Forest",

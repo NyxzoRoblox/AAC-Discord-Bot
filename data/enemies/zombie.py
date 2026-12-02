@@ -3,7 +3,6 @@
 enemy = {
     "name": "Zombie",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Zombie",
-    "caption": "“Zombie villager just breaks the door.\"",
     "roles": [
         {
             "area": "Dungeon",

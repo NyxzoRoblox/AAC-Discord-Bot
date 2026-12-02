@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin Chief",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Chief",
-    "caption": "Bro got that village buffet build",
     "roles": [
         {
             "area": "Forest",

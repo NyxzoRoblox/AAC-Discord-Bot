@@ -3,7 +3,6 @@
 enemy = {
     "name": "Mr Bones",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mr._Bones",
-    "caption": "Bad to the BONE!",
     "roles": [
         {
             "area": "Dungeon",

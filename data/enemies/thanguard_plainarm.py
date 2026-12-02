@@ -3,7 +3,6 @@
 enemy = {
     "name": "Thanguard Plainarm",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Thanguard_Plainarm",
-    "caption": "WELCOME TO THE UNDERGROUND",
     "roles": [
         {
             "area": "Mines",

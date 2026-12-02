@@ -4,7 +4,6 @@ player_class = {
     "name": "Bard",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bard",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "CHA",
     "starter_weapon": "Simple Lute",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Ballad of Revelry",
             "level": "Lv 1",
-            "description": "Perform the ballad of revelry granting the party healing scaling with the caster's charisma.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Ballad of Heroism",
             "level": "Lv 1",
-            "description": "Perform the ballad of heroism increasing the parties damage dealt in accordance with the caster's charisma.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Bardic Inspiration",
             "level": "Lv 1",
-            "description": "Inspire an ally, granting them extra energy and damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Vicious Mockery",
             "level": "Lv 3",
-            "description": "Release a vicious barrage of insults toward an enemy.",
             "damage": "6 Psychic",
             "scaling": "2.5% CHA",
             "cost": "1",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Serenade",
             "level": "Lv 5",
-            "description": "Serenade an enemy with a strangling Projectile, charming them briefly.",
             "damage": "10 Force",
             "scaling": "2% CHA",
             "cost": "2",

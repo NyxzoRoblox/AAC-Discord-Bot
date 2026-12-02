@@ -3,7 +3,6 @@
 enemy = {
     "name": "Spooky Slime",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Spooky_Slime",
-    "caption": "\"You fear Slimes? I'm even worst...\"",
     "roles": [
         {
             "area": "Spooky Science",

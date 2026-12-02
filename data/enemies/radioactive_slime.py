@@ -3,7 +3,6 @@
 enemy = {
     "name": "Radioactive Slime",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Radioactive_Slime",
-    "caption": "Big boy",
     "roles": [
         {
             "area": "Sewers",

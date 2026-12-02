@@ -4,7 +4,6 @@ player_class = {
     "name": "Druid",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Druid",
     "kind": "Subclass",
-    "caption": "Who thought it was a balanced idea to give a near-full healer kit an AoE?",
     "main_stats": "FTH & CON",
     "starter_weapon": "Simple Tome",
     "base_class": "Priest",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Nature's Gift",
             "level": "Lv 1",
-            "description": "Imbue a teammates weapon with nature energy, granting their physical attacks equivalent to your faith scaling.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Summon Animal Companion",
             "level": "Lv 4",
-            "description": "Summon forth an animal companion from the wilderness to fight alongside you.",
             "damage": "-",
             "scaling": "-",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Poison Spray",
             "level": "Lv 6",
-            "description": "Spew poison at an enemy damaging them and poisoning them afterward.",
             "damage": "12 Poison",
             "scaling": "2% FTH",
             "cost": "2",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Restore Life",
             "level": "Lv 6",
-            "description": "Imbue allies with lingering nature energy, restoring their bodies.",
             "damage": "-",
             "scaling": "-",
             "cost": "2",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Bear",
             "level": "-",
-            "description": "Summon forth an animal companion from the wilderness to fight alongside you.",
             "damage": "-",
             "scaling": "0.9% FTH",
             "cost": "2",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Maul",
             "level": "Lv 1",
-            "description": "N/A.",
             "damage": "6.5 Physical",
             "scaling": "1.5% FTH",
             "cost": "0",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Call of the Wild",
             "level": "Lv 1",
-            "description": "N/A.",
             "damage": "2.5x3 Thunder",
             "scaling": "1% FTH",
             "cost": "2",
@@ -98,7 +90,6 @@ player_class = {
         {
             "name": "Headlong Rush",
             "level": "Lv 7",
-            "description": "N/A.",
             "damage": "10 Physical",
             "scaling": "2.5% FTH",
             "cost": "3",

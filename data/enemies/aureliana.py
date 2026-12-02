@@ -3,7 +3,6 @@
 enemy = {
     "name": "Aureliana",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Aureliana",
-    "caption": "Ender of solo runs.",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Scientist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Scientist",
-    "caption": "Couldn't he cure cancer or something instead of this?",
     "roles": [
         {
             "area": "Sewers",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Grovetender Kai",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Grovetender_Kai",
-    "caption": "Will lovingly beat you to death",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin",
-    "caption": "MEGA KNIGHT!!!!!!",
     "roles": [
         {
             "area": "Forest",

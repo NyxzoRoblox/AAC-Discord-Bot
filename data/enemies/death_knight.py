@@ -3,7 +3,6 @@
 enemy = {
     "name": "Death Knight",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Death_Knight",
-    "caption": "...Warrior class stereotype on their side?",
     "roles": [
         {
             "area": "Dungeon",

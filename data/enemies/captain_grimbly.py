@@ -3,7 +3,6 @@
 enemy = {
     "name": "Captain Grimbly",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Captain_Grimbly",
-    "caption": "WHO THE HELL IS GRIMBLY",
     "roles": [
         {
             "area": "Forest",

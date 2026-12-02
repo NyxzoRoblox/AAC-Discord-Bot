@@ -3,7 +3,6 @@
 enemy = {
     "name": "Shard of Miiter",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Shard_of_Miiter",
-    "caption": "I'M HERE TO KILL CHAOS",
     "roles": [
         {
             "area": "Sewers",

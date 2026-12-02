@@ -3,7 +3,6 @@
 enemy = {
     "name": "Skeleton",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Skeleton",
-    "caption": "Bad to the bone.",
     "roles": [
         {
             "area": "Dungeon",

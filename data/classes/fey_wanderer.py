@@ -4,7 +4,6 @@ player_class = {
     "name": "Fey Wanderer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Fey_Wanderer",
     "kind": "Subclass",
-    "caption": "I have a oversized, overfantasized, and unappreciated bug in my kit.",
     "main_stats": "DEX, CHA",
     "starter_weapon": "Simple Bow",
     "base_class": "Ranger",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Feyfire Mark",
             "level": "Lv 1",
-            "description": "Mark a target, causing them to take an additional hit of psychic damage whenever damage is done to them.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Summon Fey Wisp",
             "level": "Lv 4",
-            "description": "Summon a helpful fey creature to aid you in combat.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Faerie Arrow",
             "level": "Lv 6",
-            "description": "Shoot an arrow sparking with fey flames, dealing moderate damage and inflicting faerie fire.",
             "damage": "8 Psychic",
             "scaling": "1.75% DEX, 2.5% CHA",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Feyspark Arrow",
             "level": "Lv 8",
-            "description": "Fire an arrow with a small pouch of pixie dust attached, after a turn it explodes dealing damage to all enemies and applying faerie fire.",
             "damage": "12 Psychic",
             "scaling": "1% DEX, 2% CHA",
             "cost": "3",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Wisp",
             "level": "-",
-            "description": "Summon a helpful fey creature to aid you in combat.",
             "damage": "-",
             "scaling": "0.75% DEX, 1.25% CHA",
             "cost": "0",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Dust Bolt",
             "level": "-",
-            "description": "N/A.",
             "damage": "3 Force",
             "scaling": "0.75% DEX, 2.5% CHA",
             "cost": "0",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Magic Dust",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -98,7 +90,6 @@ player_class = {
         {
             "name": "Charming Colors",
             "level": "-",
-            "description": "N/A.",
             "damage": "4 Force",
             "scaling": "1% DEX, 3% CHA",
             "cost": "2",
@@ -110,7 +101,6 @@ player_class = {
         {
             "name": "Faerie Fire",
             "level": "-",
-            "description": "N/A.",
             "damage": "7 Psychic",
             "scaling": "0.8% DEX, 2.55% CHA",
             "cost": "2",

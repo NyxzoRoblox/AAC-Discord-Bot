@@ -3,7 +3,6 @@
 enemy = {
     "name": "Alar, Prince of Elfkin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Alar",
-    "caption": "Let's dance",
     "roles": [
         {
             "area": "Timestream Event",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Alar, Twisted Blade of Aion",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Alar",
-    "caption": "NIHIL! NIHIL! NIHIL!",
     "roles": [
         {
             "area": "Timestream Event",

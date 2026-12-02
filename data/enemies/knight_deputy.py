@@ -3,7 +3,6 @@
 enemy = {
     "name": "Knight Deputy",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Knight_Deputy",
-    "caption": "Rally machine",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Cave Bat",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Cave_Bat",
-    "caption": "They are delicious!",
     "roles": [
         {
             "area": "Mines",

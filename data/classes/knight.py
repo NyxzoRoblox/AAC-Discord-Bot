@@ -4,7 +4,6 @@ player_class = {
     "name": "Knight",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Knight_(Subclass)",
     "kind": "Subclass",
-    "caption": "gets hit WHY ME?",
     "main_stats": "CON",
     "starter_weapon": "Simple Sword",
     "base_class": "Warrior",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Declaration of War",
             "level": "Lv 1",
-            "description": "Cast a declaration of war towards your enemies, taunting them all for three turns.",
             "damage": "2 Thunder",
             "scaling": "1.5% CON",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Bulwark Rush",
             "level": "Lv 6",
-            "description": "Charge an enemy, slamming into them dealing damage based on your CON, displacing the victim.",
             "damage": "9 Physical",
             "scaling": "2.5% CON, 1.5% STR",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Warlord Strike",
             "level": "Lv 8",
-            "description": "A slash that renders the opponent shaking with fear.",
             "damage": "13 Physical",
             "scaling": "1.5% STR, 1.5% CON",
             "cost": "3",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Vampire",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Vampire",
-    "caption": "Bro you're a vampire, say the line.",
     "roles": [
         {
             "area": "Dungeon",

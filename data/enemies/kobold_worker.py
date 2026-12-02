@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kobold Worker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Worker",
-    "caption": "Imagine being a fantasy creature and getting a 9-to-5.",
     "roles": [
         {
             "area": "Mines",

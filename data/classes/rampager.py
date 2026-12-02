@@ -4,7 +4,6 @@ player_class = {
     "name": "Rampager",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rampager",
     "kind": "Subclass",
-    "caption": "Why does my trainer keep getting killed...",
     "main_stats": "STR",
     "starter_weapon": "Greatsword",
     "base_class": "Warrior",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Brutal Slashes",
             "level": "Lv 1",
-            "description": "Unleash two brutal slashes at a single target.",
             "damage": "8.5x2 Physical",
             "scaling": "1.25% STR",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Ravage",
             "level": "Lv 3",
-            "description": "Release all your energy to unleash powerful strikes against random enemies.",
             "damage": "6 Physical",
             "scaling": "1% STR",
             "cost": "X",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Berserk",
             "level": "Lv 4",
-            "description": "Release a loud shout, lowering your own defenses, but increasing your damage dealt greatly.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Cleaving Blow",
             "level": "Lv 6",
-            "description": "A large sweep that hits all enemies, dealing damage to each and crippling them.",
             "damage": "11 Physical",
             "scaling": "1.25% STR",
             "cost": "4",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Overpowering Slash",
             "level": "Lv 7",
-            "description": "A heavy downward slash that stuns a single enemy while granting you a damage buff in exchance for increased damage taken.",
             "damage": "17 Physical",
             "scaling": "2.5% STR",
             "cost": "4",

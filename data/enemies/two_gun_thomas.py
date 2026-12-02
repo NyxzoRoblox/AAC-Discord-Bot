@@ -3,7 +3,6 @@
 enemy = {
     "name": "Two Gun Thomas",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Two_Gun_Thomas",
-    "caption": "All For One, One For All.",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Snatcher",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Snatcher",
-    "caption": "bait used to be beli- IS THAT THE SNATCHER?!?!",
     "roles": [
         {
             "area": "Timestream Event",

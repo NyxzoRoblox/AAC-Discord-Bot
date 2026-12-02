@@ -3,7 +3,6 @@
 enemy = {
     "name": "Terrorwood Golem",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Terrorwood_Golem",
-    "caption": "\"Hug a Tree\"",
     "roles": [
         {
             "area": "Pumpkin Road",

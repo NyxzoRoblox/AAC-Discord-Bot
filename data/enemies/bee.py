@@ -3,7 +3,6 @@
 enemy = {
     "name": "Bee",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bee",
-    "caption": "“According to all known laws of poison, there is no way that a bee should be able to poison this much.",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin Worker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Worker",
-    "caption": "Pretty sure, this mine isn't OSHA compliant.",
     "roles": [
         {
             "area": "Mines",

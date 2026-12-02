@@ -3,7 +3,6 @@
 enemy = {
     "name": "Piloted Hearth Monarch",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Piloted_Hearth_Monarch",
-    "caption": "\"The Underking demands you DIE\"",
     "roles": [
         {
             "area": "Mines",

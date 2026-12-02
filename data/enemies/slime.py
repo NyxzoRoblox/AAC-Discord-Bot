@@ -3,7 +3,6 @@
 enemy = {
     "name": "Slime",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Slime",
-    "caption": "The Real Slime Shady",
     "roles": [
         {
             "area": "Dungeon",

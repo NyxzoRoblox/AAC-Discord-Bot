@@ -3,7 +3,6 @@
 enemy = {
     "name": "Yvonne, Your Soulbond",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Yvons",
-    "caption": "...I haven't talked like this in a long time.",
     "roles": [
         {
             "area": "Yvons' Room",

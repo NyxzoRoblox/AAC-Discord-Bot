@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rat Cultist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rat_Cultist",
-    "caption": "Certified spammer",
     "roles": [
         {
             "area": "Sewers",

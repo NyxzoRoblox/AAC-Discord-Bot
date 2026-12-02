@@ -3,7 +3,6 @@
 enemy = {
     "name": "Yvons",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Yvons",
-    "caption": "I'm only perfect in your guys' hearts!",
     "roles": [
         {
             "area": "Yvons' Room",

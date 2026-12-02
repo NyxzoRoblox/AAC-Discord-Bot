@@ -3,7 +3,6 @@
 enemy = {
     "name": "Devilman",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Devilman",
-    "caption": "Jackpot!",
     "roles": [
         {
             "area": "Dungeon",

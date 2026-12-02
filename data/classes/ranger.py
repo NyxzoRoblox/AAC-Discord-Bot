@@ -4,7 +4,6 @@ player_class = {
     "name": "Ranger",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Ranger",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "DEX",
     "starter_weapon": "Simple Bow",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Shoot",
             "level": "Lv 1",
-            "description": "Aim and shoot with your bow to deal moderate damage.",
             "damage": "6 Physical",
             "scaling": "1% STR, 2% DEX",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Rain of Arrows",
             "level": "Lv 1",
-            "description": "Fire a volley of arrows into the air, causing them to rain down onto all enemies.",
             "damage": "2.5x3 Physical",
             "scaling": "1% DEX",
             "cost": "2",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Hunter's Mark",
             "level": "Lv 3",
-            "description": "Mark a target, causing them to take an additional hit of force damage whenever damage is done to them.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Giant Slayer",
             "level": "Lv 5",
-            "description": "Fire powerful charged shot, made to bring even the largest beasts to their knees.",
             "damage": "14 Physical",
             "scaling": "2% DEX",
             "cost": "3",

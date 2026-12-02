@@ -3,7 +3,6 @@
 enemy = {
     "name": "Baby",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Baby",
-    "caption": "googoo dah dah\n\"世界を断ち切る斬撃 Chaos Cut End.\"",
     "roles": [
         {
             "area": "Dungeon",

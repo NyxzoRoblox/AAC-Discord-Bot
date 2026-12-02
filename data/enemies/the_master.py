@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Master",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Master",
-    "caption": "We find the idea of 4 lives absurd... And you, didnt value- any of them.",
     "roles": [
         {
             "area": "Dungeon",

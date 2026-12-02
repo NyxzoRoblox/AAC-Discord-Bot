@@ -3,7 +3,6 @@
 enemy = {
     "name": "Chaos Spawn",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Chaos_Spawn",
-    "caption": "Wants a hug",
     "roles": [
         {
             "area": "Timestream Event",

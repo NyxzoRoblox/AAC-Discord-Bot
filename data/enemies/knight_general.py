@@ -3,7 +3,6 @@
 enemy = {
     "name": "Knight General",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Knight_General",
-    "caption": "WHY.WONT.YOU.DIE?!",
     "roles": [
         {
             "area": "Dungeon",

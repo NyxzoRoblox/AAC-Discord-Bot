@@ -4,7 +4,6 @@ player_class = {
     "name": "Brawler",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Brawler",
     "kind": "Class",
-    "caption": "WELCOME TO BRAWLER WE HAVE: POWERBANK HOMELESS TICKLE MONSTER [GAMBLING] ADDICT\" - MrDerpD",
     "main_stats": "STR/DEX",
     "starter_weapon": "Simple Gauntlets",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Strike",
             "level": "Lv 1",
-            "description": "A simple punch that deals moderate damage.",
             "damage": "6 Physical",
             "scaling": "2% STR, 1% DEX",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Sweep",
             "level": "Lv 1",
-            "description": "Sweep the leg damaging opponents and reducing their chance to dodge.",
             "damage": "10 Physical",
             "scaling": "1.5% STR, 1.5% DEX",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Barrage",
             "level": "Lv 3",
-            "description": "A burst of fist attacks.",
             "damage": "5x3 Physical",
             "scaling": "1.25% STR, 1.25% DEX",
             "cost": "2",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Psych Up",
             "level": "Lv 5",
-            "description": "Bring your fighting spirit forth and increase damage dealt.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",

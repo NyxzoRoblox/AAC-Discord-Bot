@@ -3,7 +3,6 @@
 enemy = {
     "name": "Ranger",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Ranger_(Enemy)",
-    "caption": "An enemy ranger.",
     "roles": [
         {
             "area": "Forest",

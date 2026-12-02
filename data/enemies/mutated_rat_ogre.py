@@ -3,7 +3,6 @@
 enemy = {
     "name": "Mutated Rat Ogre",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mutated_Rat_Ogre",
-    "caption": "Ratoraga",
     "roles": [
         {
             "area": "Sewers",

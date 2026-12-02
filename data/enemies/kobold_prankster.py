@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kobold Prankster",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Prankster",
-    "caption": "\"An egg-cellent prank!\"",
     "roles": [
         {
             "area": "Kobold Pranksters",

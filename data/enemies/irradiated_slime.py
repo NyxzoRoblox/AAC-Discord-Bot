@@ -3,7 +3,6 @@
 enemy = {
     "name": "Irradiated Slime",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Irradiated_Slime",
-    "caption": "Slime but irradiated, wow!",
     "roles": [
         {
             "area": "Sewers",

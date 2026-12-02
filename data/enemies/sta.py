@@ -3,7 +3,6 @@
 enemy = {
     "name": "Sta",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Duelist",
-    "caption": "Ain't that a kick in the head?",
     "roles": [
         {
             "area": "Timestream Event",

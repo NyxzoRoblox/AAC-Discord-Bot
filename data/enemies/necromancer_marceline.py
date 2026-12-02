@@ -3,7 +3,6 @@
 enemy = {
     "name": "Necromancer Marceline",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Necromancer_Marceline",
-    "caption": "Way older than she looks",
     "roles": [
         {
             "area": "Dungeon",

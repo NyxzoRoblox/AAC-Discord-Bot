@@ -3,7 +3,6 @@
 enemy = {
     "name": "Bandit",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bandit",
-    "caption": "Despite my literal name, i can't jug or rob you.",
     "roles": [
         {
             "area": "Forest",

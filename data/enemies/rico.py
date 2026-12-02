@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rico",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rico",
-    "caption": "Kaboom?",
     "roles": [
         {
             "area": "Sewers",

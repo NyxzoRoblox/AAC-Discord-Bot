@@ -4,7 +4,6 @@ player_class = {
     "name": "Occultist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Occultist",
     "kind": "Subclass",
-    "caption": "oooh im evil ooooh im casting an evil spelll ooooh +3 Rallied and Overflow to enemies ooooh +3 Cancer and Aids to allies oooh",
     "main_stats": "FTH",
     "starter_weapon": "-",
     "base_class": "Priest",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Embrace Chaos",
             "level": "Lv 1",
-            "description": "Call upon chaotic power to heal wounds. May have unintended side effects.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -30,7 +28,6 @@ player_class = {
         {
             "name": "Chaotic Reshaping",
             "level": "Lv 3",
-            "description": "A quick but powerful healing ritual that reshapes the body of its target, beware random side effects.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -42,7 +39,6 @@ player_class = {
         {
             "name": "Mind Blast",
             "level": "Lv 8",
-            "description": "Channel a powerful blast using your mind dealing psychic damage to all enemies and applying random effects. This damage is increased against feared enemies.",
             "damage": "7 Psychic",
             "scaling": "2% FTH",
             "cost": "2",
@@ -54,7 +50,6 @@ player_class = {
         {
             "name": "Nightmare",
             "level": "Lv 10",
-            "description": "Break into the mind of an enemy, inflicting petrifying nightmares and decreasing their defenses.",
             "damage": "16.5 Dark",
             "scaling": "3% FTH",
             "cost": "4",

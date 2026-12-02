@@ -3,7 +3,6 @@
 enemy = {
     "name": "Visage of Ambition",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Visage_of_Ambition",
-    "caption": "useless bumm2",
     "roles": [
         {
             "area": "Sewers",

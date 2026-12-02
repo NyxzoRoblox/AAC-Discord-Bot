@@ -3,7 +3,6 @@
 enemy = {
     "name": "Voidling",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Voidling",
-    "caption": "How are they even born?",
     "roles": [
         {
             "area": "Dungeon",

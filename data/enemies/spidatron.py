@@ -3,7 +3,6 @@
 enemy = {
     "name": "Spidatron",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Spidatron",
-    "caption": "It's a spider. You just don't believe it yet.",
     "roles": [
         {
             "area": "Mines",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Raphne, Relic Thief",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Raphne",
-    "caption": "I do not like this enemy. Her smug aura mocks me.",
     "roles": [
         {
             "area": "Dungeon",

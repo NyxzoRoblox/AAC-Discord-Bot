@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Drifter",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Drifter",
-    "caption": "Howdy partner.",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Brigand Bladesman",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Brigand_Bladesman",
-    "caption": "John AAC",
     "roles": [
         {
             "area": "Forest",

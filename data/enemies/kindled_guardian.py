@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kindled Guardian",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kindled_Guardian",
-    "caption": "I'm WAY better than that BLUE thing.",
     "roles": [
         {
             "area": "Mines",

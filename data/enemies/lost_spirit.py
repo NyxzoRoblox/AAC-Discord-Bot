@@ -3,7 +3,6 @@
 enemy = {
     "name": "Lost Spirit",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Lost_Spirit",
-    "caption": "found a strange spirit when",
     "roles": [
         {
             "area": "Dungeon",

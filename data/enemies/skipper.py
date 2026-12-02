@@ -3,7 +3,6 @@
 enemy = {
     "name": "Skipper",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Skipper",
-    "caption": "Just smile and wave, boys. Smile and wave!",
     "roles": [
         {
             "area": "Sewers",

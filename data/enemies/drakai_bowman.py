@@ -3,7 +3,6 @@
 enemy = {
     "name": "Drakai Bowman",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Drakai_Bowman",
-    "caption": "It's Bowmen actually",
     "roles": [
         {
             "area": "Timestream Event",

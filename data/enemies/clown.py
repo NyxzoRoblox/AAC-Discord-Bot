@@ -3,7 +3,6 @@
 enemy = {
     "name": "Clown",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Clown",
-    "caption": "\"Despite Everything it's still you\"",
     "roles": [
         {
             "area": "Dungeon",

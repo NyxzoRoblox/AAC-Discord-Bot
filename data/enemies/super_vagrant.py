@@ -3,7 +3,6 @@
 enemy = {
     "name": "Super Vagrant",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Super_Vagrant",
-    "caption": "Pure. Aura.",
     "roles": [
         {
             "area": "Sewers",

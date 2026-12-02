@@ -3,7 +3,6 @@
 enemy = {
     "name": "Follower",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Follower",
-    "caption": "Sacrifices himself to heal 2 hp",
     "roles": [
         {
             "area": "Sewers",

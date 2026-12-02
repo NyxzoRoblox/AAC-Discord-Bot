@@ -4,7 +4,6 @@ player_class = {
     "name": "Rogue",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rogue",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "DEX/LCK",
     "starter_weapon": "Simple Dagger",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Strike",
             "level": "Lv 1",
-            "description": "A simple punch that deals moderate damage.",
             "damage": "6 Physical",
             "scaling": "2% STR, 1% DEX",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Stab",
             "level": "Lv 1",
-            "description": "An attack from an unforeseen angle, delivering swift death to enemies.",
             "damage": "8 Physical",
             "scaling": "2% DEX, 1% LCK",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Prep Time",
             "level": "Lv 3",
-            "description": "Enter a low stance, preparing yourself to attack, gaining increased crit chance and applying poison to your weapon.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Poke Up",
             "level": "Lv 5",
-            "description": "A lacerating combo meant to cause bleeding.",
             "damage": "4x3 Physical",
             "scaling": "1% STR, 1.5% DEX, 1% LCK",
             "cost": "2",

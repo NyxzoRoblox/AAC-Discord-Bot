@@ -3,7 +3,6 @@
 enemy = {
     "name": "Angered Wizard",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Angered_Wizard",
-    "caption": "\"I didn't ask how big the room is, I said I cast Fireball!\"",
     "roles": [
         {
             "area": "Forest",

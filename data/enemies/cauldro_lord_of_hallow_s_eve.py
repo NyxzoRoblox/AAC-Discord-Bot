@@ -3,7 +3,6 @@
 enemy = {
     "name": "Cauldro, Lord of Hallow's Eve",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Cauldro,_Lord_of_Hallows'_Eve",
-    "caption": "What a sorry ending to this tale, is it not?",
     "roles": [
         {
             "area": "Pumpkin Road",

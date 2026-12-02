@@ -3,7 +3,6 @@
 enemy = {
     "name": "Galdamir, Underworld Boss",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Galdamir",
-    "caption": "/*Block* *Missed* *Missed* *Block* *Block* *Block*",
     "roles": [
         {
             "area": "Timestream Event",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Triple T",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Triple_T",
-    "caption": "tung tung tung sahur",
     "roles": [
         {
             "area": "???",

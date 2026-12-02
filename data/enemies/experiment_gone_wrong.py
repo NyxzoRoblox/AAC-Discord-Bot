@@ -3,7 +3,6 @@
 enemy = {
     "name": "Experiment Gone Wrong",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Experiment_Gone_Wrong",
-    "caption": "\"I see nothing wrong with me\"",
     "roles": [
         {
             "area": "Spooky Science",

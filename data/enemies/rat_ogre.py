@@ -3,7 +3,6 @@
 enemy = {
     "name": "Rat Ogre",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Rat_Ogre",
-    "caption": "Beautiful dropkicks",
     "roles": [
         {
             "area": "Sewers",

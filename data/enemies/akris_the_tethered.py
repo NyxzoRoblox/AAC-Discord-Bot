@@ -3,7 +3,6 @@
 enemy = {
     "name": "Akris, The Tethered",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Akris,_The_Tethered",
-    "caption": "i am man of trees",
     "roles": [
         {
             "area": "Hallow Street",

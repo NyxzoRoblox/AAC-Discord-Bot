@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin Rifle Guard",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Rifle_Guard",
-    "caption": "Back up, a bit for me",
     "roles": [
         {
             "area": "Forest",

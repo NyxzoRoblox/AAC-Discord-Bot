@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goldhand Elias",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goldhand_Elias",
-    "caption": "This guy has lore. Probably.",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Alar, Scion of Ruination",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Alar",
-    "caption": "Miss me yet?",
     "roles": [
         {
             "area": "Timestream Event",

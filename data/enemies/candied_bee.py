@@ -3,7 +3,6 @@
 enemy = {
     "name": "Candied Bee",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Candied_Bee",
-    "caption": "\"Does it taste like honey?\"",
     "roles": [
         {
             "area": "Hallow Street",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Blackened Skeleton",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Blackened_Skeleton",
-    "caption": "Side Character moment.",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Dwarftech Obliterator",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Dwarftech_Obliterator",
-    "caption": "ARTILJERIJA!",
     "roles": [
         {
             "area": "Mines",

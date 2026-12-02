@@ -3,7 +3,6 @@
 enemy = {
     "name": "Giant Halloween Spirit",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Giant_Halloween_Spirit",
-    "caption": "\"BOOOOOOOOOO!!!\"",
     "roles": [
         {
             "area": "Spooky Science",

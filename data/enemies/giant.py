@@ -3,7 +3,6 @@
 enemy = {
     "name": "Giant",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Giant",
-    "caption": "You're getting blocked, buddy.",
     "roles": [
         {
             "area": "Forest",

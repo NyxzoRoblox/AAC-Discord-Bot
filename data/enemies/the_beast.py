@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Beast",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Beast",
-    "caption": "Who let the dog out!",
     "roles": [
         {
             "area": "Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Aion, Master of Time",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Aion",
-    "caption": "You got some time?",
     "roles": [
         {
             "area": "Timestream Event",

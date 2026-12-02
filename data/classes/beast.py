@@ -4,7 +4,6 @@ player_class = {
     "name": "Beast",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Beast",
     "kind": "Subclass",
-    "caption": "\"If my eyes turn run... red.\"",
     "main_stats": "STR, DEX",
     "starter_weapon": "Simple Gauntlets",
     "base_class": "Brawler",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Unleash",
             "level": "Lv 1",
-            "description": "Unleash the beast within, increasing damage taken, but increasing damage dealt, and allowing you to heal a portion of damage dealt.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Wild Swipes",
             "level": "Lv 6",
-            "description": "Unleash a barrage of wild strikes, hacking away at the desired target until nothing is left.",
             "damage": "5x5 Physical",
             "scaling": "1% STR, 0.5% DEX",
             "cost": "3",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Wolf Step",
             "level": "Lv 8",
-            "description": "Leap at an enemy, knocking them off balance and causing mild bleeding.",
             "damage": "11 Physical",
             "scaling": "2% STR, 1% DEX",
             "cost": "1",

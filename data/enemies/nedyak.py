@@ -3,7 +3,6 @@
 enemy = {
     "name": "Nedyak",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Nedyak",
-    "caption": "Doom WHAT DO YOU MEAN DOOM!",
     "roles": [
         {
             "area": "Forest",

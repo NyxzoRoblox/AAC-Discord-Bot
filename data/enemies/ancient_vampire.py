@@ -3,7 +3,6 @@
 enemy = {
     "name": "Ancient Vampire",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Ancient_Vampire",
-    "caption": "KONO DIO DA!",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Grandmaster Knight Peranil",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Grandmaster_Knight_Peranil",
-    "caption": "You stand no chance against my FAITH.",
     "roles": [
         {
             "area": "Mines",

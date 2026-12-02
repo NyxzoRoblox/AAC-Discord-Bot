@@ -3,7 +3,6 @@
 enemy = {
     "name": "Visage of the Whisperer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Visage_of_the_Whisperer",
-    "caption": "Kill ASAP",
     "roles": [
         {
             "area": "Sewers",

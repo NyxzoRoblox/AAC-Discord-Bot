@@ -3,7 +3,6 @@
 enemy = {
     "name": "Strange Phantom",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Strange_Phantom",
-    "caption": "Who are you gonna call? The ghost busters?",
     "roles": [
         {
             "area": "Dungeon",

@@ -4,7 +4,6 @@ player_class = {
     "name": "Bard of Valor",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Bard_of_Valor",
     "kind": "Subclass",
-    "caption": "I visited a man that has 2 goons and AoE shielding. He gave me a single-target shield and no goons.",
     "main_stats": "CHA, CON",
     "starter_weapon": "Simple Lute",
     "base_class": "Bard",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Bardic Inspiration - Valor",
             "level": "Lv 1",
-            "description": "Inspire an ally with the courage of a hero, granting them extra damage, defense, and immunity to to Fear.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Ballad of Vivacity",
             "level": "Lv 4",
-            "description": "Perform the ballad of vivacity granting the party increased energy gain and crit chance depending on your charisma every turn.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Song of Shielding",
             "level": "Lv 4",
-            "description": "Play a short song, shielding an ally and giving them Bravery.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Shatter",
             "level": "Lv 6",
-            "description": "Shatter the air around the enemy, producing a sudden boom around them and deafening them.",
             "damage": "5 Thunder",
             "scaling": "0.5% CON, 1% CHA",
             "cost": "2",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Power Chord",
             "level": "Lv 8",
-            "description": "Serenade an enemy with a strangling Projectile, charming them briefly.",
             "damage": "9 Thunder",
             "scaling": "1% CON, 2% CHA",
             "cost": "4",

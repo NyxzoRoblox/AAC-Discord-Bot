@@ -3,7 +3,6 @@
 enemy = {
     "name": "Toxic Ratkin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Toxic_Ratkin",
-    "caption": "Average Tweaker in New York",
     "roles": [
         {
             "area": "Sewers",

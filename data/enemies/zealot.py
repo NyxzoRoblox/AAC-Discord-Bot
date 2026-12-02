@@ -3,7 +3,6 @@
 enemy = {
     "name": "Zealot",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Zealot",
-    "caption": "Certified God Glazer",
     "roles": [
         {
             "area": "Dungeon",

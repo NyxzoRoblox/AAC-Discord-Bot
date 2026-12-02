@@ -4,7 +4,6 @@ player_class = {
     "name": "Elementalist",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Elementalist",
     "kind": "Subclass",
-    "caption": "Energy Slave 💔💔",
     "main_stats": "STR, DEX, FTH",
     "starter_weapon": "Simple Gauntlets",
     "base_class": "Brawler",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Elemental Stance",
             "level": "Lv 1",
-            "description": "Enter an elemental stance, granting various buffs while changing your Elemental Fist.",
             "damage": "-",
             "scaling": "-",
             "cost": "X",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Way of Fire",
             "level": "Lv 1",
-            "description": "Enter the way of fire stance, increasing damage and causing attacks to inflict burn.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Way of Water",
             "level": "Lv 1",
-            "description": "Enter the way of water stance, increasing damage and giving a chance for double energy.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Way of Wind",
             "level": "Lv 1",
-            "description": "Enter the way of wind stance, increasing dodge chance and critical strike potency.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Way of Earth",
             "level": "Lv 1",
-            "description": "Enter the way of earth stance, increasing damage reduction.",
             "damage": "-",
             "scaling": "-",
             "cost": "0",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Meditative Aura",
             "level": "Lv 4",
-            "description": "Tap into your inner spirit drawing it forth and imbuing your allies with holy energy, calming their minds and allowing them to focus.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",
@@ -86,7 +79,6 @@ player_class = {
         {
             "name": "Meditative Aura",
             "level": "Lv 4",
-            "description": "Tap into your inner spirit drawing it forth and imbuing your allies with holy energy, calming their minds and allowing them to focus.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",
@@ -98,7 +90,6 @@ player_class = {
         {
             "name": "Meditative Aura",
             "level": "Lv 4",
-            "description": "Tap into your inner spirit drawing it forth and imbuing your allies with holy energy, calming their minds and allowing them to focus.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",
@@ -110,7 +101,6 @@ player_class = {
         {
             "name": "Meditative Aura",
             "level": "Lv 4",
-            "description": "Tap into your inner spirit drawing it forth and imbuing your allies with holy energy, calming their minds and allowing them to focus.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",
@@ -122,7 +112,6 @@ player_class = {
         {
             "name": "Meditative Aura",
             "level": "Lv 4",
-            "description": "Tap into your inner spirit drawing it forth and imbuing your allies with holy energy, calming their minds and allowing them to focus.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",
@@ -134,7 +123,6 @@ player_class = {
         {
             "name": "Elemental Fist",
             "level": "Lv 6",
-            "description": "Release a heavy punch that differs depending on your current stance.",
             "damage": "20 Holy",
             "scaling": "1.85% STR, 1.85% DEX, 1.85% FTH",
             "cost": "4",
@@ -146,7 +134,6 @@ player_class = {
         {
             "name": "Elemental Fist",
             "level": "Lv 6",
-            "description": "Deals fire damage. Applies 5 burn and 2 shaken. Does more damage against burning enemies.",
             "damage": "20 Fire",
             "scaling": "1.85% STR, 1.85% DEX, 1.85% FTH",
             "cost": "4",
@@ -158,7 +145,6 @@ player_class = {
         {
             "name": "Elemental Fist",
             "level": "Lv 6",
-            "description": "Deals cold damage. Deals 6 damage but hits 3 times. Applies Weakened Soul on hits.",
             "damage": "6x3 Cold",
             "scaling": "1.85% STR, 1.85% DEX, 1.85% FTH",
             "cost": "4",
@@ -170,7 +156,6 @@ player_class = {
         {
             "name": "Elemental Fist",
             "level": "Lv 6",
-            "description": "Applies 3 Crippled and 1 Unforeseen on yourself. Does more damage on a critical hit.",
             "damage": "20 Force",
             "scaling": "1.85% STR, 1.85% DEX, 1.85% FTH",
             "cost": "4",
@@ -182,7 +167,6 @@ player_class = {
         {
             "name": "Elemental Fist",
             "level": "Lv 6",
-            "description": "Deals physical damage. Applies stunned and 2 vulnerable.",
             "damage": "20 Physical",
             "scaling": "1.85% STR, 1.85% DEX, 1.85% FTH",
             "cost": "4",

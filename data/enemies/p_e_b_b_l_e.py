@@ -3,7 +3,6 @@
 enemy = {
     "name": "P.E.B.B.L.E",
     "url": "https://anaveragecampaign.miraheze.org/wiki/P.E.B.B.L.E",
-    "caption": "Genuine Pain to fight against",
     "roles": [
         {
             "area": "Dungeon",

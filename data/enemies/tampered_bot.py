@@ -3,7 +3,6 @@
 enemy = {
     "name": "Tampered Bot",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Tampered_Bot",
-    "caption": "EXTERMINATE. EXTERMINATE.",
     "roles": [
         {
             "area": "Mines",

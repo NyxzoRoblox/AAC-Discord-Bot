@@ -3,7 +3,6 @@
 enemy = {
     "name": "Candied Rat",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Candied_Rat",
-    "caption": "\"Meeska, Mooska, Candy now!\"",
     "roles": [
         {
             "area": "Hallow Street",

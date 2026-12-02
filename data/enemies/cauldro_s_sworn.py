@@ -3,7 +3,6 @@
 enemy = {
     "name": "Cauldro's Sworn",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Cauldro's_Sworn",
-    "caption": "\"Too much blood with high sugar rates\"",
     "roles": [
         {
             "area": "Pumpkin Road",

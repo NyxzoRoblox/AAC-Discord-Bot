@@ -3,7 +3,6 @@
 enemy = {
     "name": "Antonio Seven Scales",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Antonio_Seven_Scales",
-    "caption": "That's how mafia works",
     "roles": [
         {
             "area": "Dungeon",

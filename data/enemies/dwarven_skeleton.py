@@ -3,7 +3,6 @@
 enemy = {
     "name": "Dwarven Skeleton",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Dwarven_Skeleton",
-    "caption": "Welcome to the underground, how was the fall",
     "roles": [
         {
             "area": "Mines",

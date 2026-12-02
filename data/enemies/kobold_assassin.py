@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kobold Assassin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Assassin",
-    "caption": "Dollar store Goblin.",
     "roles": [
         {
             "area": "Dungeon",

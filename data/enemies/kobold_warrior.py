@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kobold Warrior",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Warrior",
-    "caption": "the dragon gene went to his head",
     "roles": [
         {
             "area": "Dungeon",

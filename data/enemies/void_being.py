@@ -3,7 +3,6 @@
 enemy = {
     "name": "Void Being",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Void_Being",
-    "caption": "Nedyak's good buddy",
     "roles": [
         {
             "area": "Dungeon",

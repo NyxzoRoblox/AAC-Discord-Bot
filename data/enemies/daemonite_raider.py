@@ -3,7 +3,6 @@
 enemy = {
     "name": "Daemonite Raider",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Daemonite_Raider",
-    "caption": "Tore off its own arm to swing it like a sword. An IQ too high...?",
     "roles": [
         {
             "area": "Timestream Event",

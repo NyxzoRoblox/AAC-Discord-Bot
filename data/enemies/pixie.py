@@ -3,7 +3,6 @@
 enemy = {
     "name": "Pixie",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Pixie",
-    "caption": "I asked for a healer and got FAAAAAAH Tinkerbell",
     "roles": [
         {
             "area": "Forest",

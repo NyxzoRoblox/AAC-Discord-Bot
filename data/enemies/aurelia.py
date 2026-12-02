@@ -3,7 +3,6 @@
 enemy = {
     "name": "Aurelia",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Aurelia",
-    "caption": "Do You Bleed?",
     "roles": [
         {
             "area": "Dungeon",

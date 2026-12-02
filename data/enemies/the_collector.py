@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Collector",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Collector",
-    "caption": "Collect My Golds",
     "roles": [
         {
             "area": "Dungeon",

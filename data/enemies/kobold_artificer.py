@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kobold Artificer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kobold_Artificer",
-    "caption": "He went to Dragon University!",
     "roles": [
         {
             "area": "Mines",

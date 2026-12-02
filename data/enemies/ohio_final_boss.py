@@ -3,7 +3,6 @@
 enemy = {
     "name": "Ohio Final Boss",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Ohio_Final_Boss",
-    "caption": "ONLY IN OHIO 💀",
     "roles": [
         {
             "area": "Thiacdemo Dungeon",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Paul",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Paul",
-    "caption": "Masha left Paul unsupervised.",
     "roles": [
         {
             "area": "Forest",

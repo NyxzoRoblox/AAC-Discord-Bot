@@ -4,7 +4,6 @@ player_class = {
     "name": "Proletarius Nox",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Proletarius_Nox",
     "kind": "Subclass",
-    "caption": "-",
     "main_stats": "INT, CHA",
     "starter_weapon": "-",
     "base_class": "Bloodkin Warlock",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Weeping Wound Hex",
             "level": "Lv 4",
-            "description": "Cast forth a sinister hex empowered by blood, leaving them with a blood hex and lowered defenses.",
             "damage": "11 Dark",
             "scaling": "1.5% INT, 2% CHA",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Crimson Theft",
             "level": "Lv 8",
-            "description": "N/A.",
             "damage": "4 Bleed",
             "scaling": "1% INT, 1.5% CHA",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Lifeleech Curse",
             "level": "Lv 11",
-            "description": "N/A.",
             "damage": "5 Dark",
             "scaling": "2% INT, 3% CHA",
             "cost": "1",

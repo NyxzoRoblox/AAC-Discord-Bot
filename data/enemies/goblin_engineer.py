@@ -3,7 +3,6 @@
 enemy = {
     "name": "Goblin Engineer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Goblin_Engineer",
-    "caption": "This is just a mechanic with firecrackers.",
     "roles": [
         {
             "area": "Dungeon",

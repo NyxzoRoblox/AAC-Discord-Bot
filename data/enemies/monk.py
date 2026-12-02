@@ -3,7 +3,6 @@
 enemy = {
     "name": "Monk",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Monk",
-    "caption": "shut up! ジェイ絵ジェ (Fist of Transcendence)",
     "roles": [
         {
             "area": "Forest",

@@ -3,7 +3,6 @@
 enemy = {
     "name": "Drakai Raider",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Drakai_Raider",
-    "caption": "There simply isn't a joke to make about this enemy",
     "roles": [
         {
             "area": "Timestream Event",

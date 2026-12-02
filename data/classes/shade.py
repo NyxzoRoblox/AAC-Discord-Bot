@@ -4,7 +4,6 @@ player_class = {
     "name": "Shade",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Shade",
     "kind": "Subclass",
-    "caption": "(Not ingame image)",
     "main_stats": "DEX/LCK/INT",
     "starter_weapon": "Simple Dagger",
     "base_class": "Rogue",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Pierce The Veil",
             "level": "Lv 1",
-            "description": "An attack from an unforeseen angle, delivering swift death to enemies.",
             "damage": "8 Force",
             "scaling": "2% DEX, 1.5% INT, 1% LCK",
             "cost": "1",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Void Darts",
             "level": "Lv 1",
-            "description": "Throw a void dart that applies toxins at a random enemy. Repeat this per 1 stack of Void Reserve.",
             "damage": "3 Void",
             "scaling": "1.5% DEX, 2% INT",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Detonation",
             "level": "Lv 1",
-            "description": "Detonate any darts stuck in an enemy dealing 3 additional base damage per stack of Punctured. Applies toxins and additional toxins per every 3 stacks of Punctured. If you kill an enemy, delve into the shadows.",
             "damage": "3 Void",
             "scaling": "1.75% DEX, 2.5% INT",
             "cost": "2",
@@ -50,7 +46,6 @@ player_class = {
         {
             "name": "Mobius Edge",
             "level": "Lv 5",
-            "description": "A lacerating combo that burns the very essence of your enemies.",
             "damage": "4.5x3 Void",
             "scaling": "1% STR, 1.5% DEX, 1.25% INT, 1% LCK",
             "cost": "2",
@@ -62,7 +57,6 @@ player_class = {
         {
             "name": "Sink In Shadows",
             "level": "Lv 8",
-            "description": "Delve into the abyssal shadow, becoming a being of dark matter for a turn. During this time, you take 0.7x damage.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -74,7 +68,6 @@ player_class = {
         {
             "name": "Abyssal Mark",
             "level": "Lv 10",
-            "description": "An attack from the front which marks enemies with Abyssal Mark, causing Void Daggers to fly to them. Guarantees Void Darts to target the marked enemy.",
             "damage": "8 Force",
             "scaling": "1.5% DEX, 2.5% INT",
             "cost": "1",

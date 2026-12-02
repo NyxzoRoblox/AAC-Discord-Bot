@@ -4,7 +4,6 @@ player_class = {
     "name": "Zealot",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Zealot_(Subclass)",
     "kind": "Subclass",
-    "caption": "\"Our enemy went on a gameshow recently and won a lifetime supply of flashbangs.\" - Entry Point",
     "main_stats": "FTH",
     "starter_weapon": "Simple Tome",
     "base_class": "Priest",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Holy Flame",
             "level": "Lv 1",
-            "description": "Unleash a bath of holy fire on your enemies, setting them all ablaze.",
             "damage": "8 Holy",
             "scaling": "1.5% FTH",
             "cost": "2",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Flash of Light",
             "level": "Lv 4",
-            "description": "Release a cascading spark of light blinding all enemies.",
             "damage": "4 Holy",
             "scaling": "1.5% FTH",
             "cost": "1",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Smite",
             "level": "Lv 6",
-            "description": "A burst of holy energy focused on a single enemy. Dealing massive damage and causing lingering wounds.",
             "damage": "15 Holy",
             "scaling": "3.5% FTH",
             "cost": "4",

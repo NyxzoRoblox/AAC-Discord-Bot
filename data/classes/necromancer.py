@@ -4,7 +4,6 @@ player_class = {
     "name": "Necromancer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Necromancer_(Subclass)",
     "kind": "Subclass",
-    "caption": "OK who to summon",
     "main_stats": "INT",
     "starter_weapon": "Simple Staff",
     "base_class": "Mage",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Summon Lesser Undead",
             "level": "Lv 1",
-            "description": "Call into the eternal pool of souls and summon the undead.",
             "damage": "-",
             "scaling": "-",
             "cost": "X",
@@ -29,7 +27,6 @@ player_class = {
         {
             "name": "Summon Greater Undead",
             "level": "Lv 1",
-            "description": "Call into the eternal pool of souls and summon a powerful undead champion.",
             "damage": "-",
             "scaling": "-",
             "cost": "X",
@@ -44,7 +41,6 @@ player_class = {
         {
             "name": "Maintain Worldly Form",
             "level": "Lv 6",
-            "description": "Set a veil of undeath on an ally or yourself, allowing them to refuse death over the duration.",
             "damage": "-",
             "scaling": "-",
             "cost": "2",
@@ -56,7 +52,6 @@ player_class = {
         {
             "name": "Baneflame",
             "level": "Lv 8",
-            "description": "Hurl banefire at your opponents, sapping their life force.",
             "damage": "6 Dark",
             "scaling": "2.5% INT",
             "cost": "2",
@@ -68,7 +63,6 @@ player_class = {
         {
             "name": "Skeleton",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.6% INT",
             "cost": "1",
@@ -80,7 +74,6 @@ player_class = {
         {
             "name": "Bone Claw",
             "level": "-",
-            "description": "N/A.",
             "damage": "7 Physical",
             "scaling": "1% INT",
             "cost": "0",
@@ -92,7 +85,6 @@ player_class = {
         {
             "name": "Funny Bone",
             "level": "-",
-            "description": "N/A.",
             "damage": "10 Physical",
             "scaling": "1.2% INT",
             "cost": "2",
@@ -104,7 +96,6 @@ player_class = {
         {
             "name": "Undead Mage",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.6% INT",
             "cost": "1",
@@ -116,7 +107,6 @@ player_class = {
         {
             "name": "Necrotic Bolt",
             "level": "-",
-            "description": "N/A.",
             "damage": "6 Necrotic",
             "scaling": "1.5% INT",
             "cost": "0",
@@ -128,7 +118,6 @@ player_class = {
         {
             "name": "Miasma",
             "level": "-",
-            "description": "N/A.",
             "damage": "6.5 Necrotic",
             "scaling": "1.25% INT",
             "cost": "2",
@@ -140,7 +129,6 @@ player_class = {
         {
             "name": "Zombie",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.4% INT",
             "cost": "2",
@@ -152,7 +140,6 @@ player_class = {
         {
             "name": "Zombie Swipe",
             "level": "-",
-            "description": "N/A.",
             "damage": "7 Physical",
             "scaling": "1.25% INT",
             "cost": "0",
@@ -164,7 +151,6 @@ player_class = {
         {
             "name": "Rotten Bite",
             "level": "-",
-            "description": "N/A.",
             "damage": "12 Physical",
             "scaling": "1.25% INT",
             "cost": "2",
@@ -176,7 +162,6 @@ player_class = {
         {
             "name": "Smash!",
             "level": "-",
-            "description": "N/A.",
             "damage": "16 Physical",
             "scaling": "2% INT",
             "cost": "4",
@@ -188,7 +173,6 @@ player_class = {
         {
             "name": "Death Knight",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.5% INT",
             "cost": "2",
@@ -200,7 +184,6 @@ player_class = {
         {
             "name": "Undertaker Blow",
             "level": "-",
-            "description": "N/A.",
             "damage": "8.5 Physical",
             "scaling": "1.25% INT",
             "cost": "0",
@@ -212,7 +195,6 @@ player_class = {
         {
             "name": "Pierce",
             "level": "-",
-            "description": "N/A.",
             "damage": "7x2 Physical",
             "scaling": "1.35% INT",
             "cost": "2",
@@ -224,7 +206,6 @@ player_class = {
         {
             "name": "Undead Knight",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.8% INT",
             "cost": "2",
@@ -236,7 +217,6 @@ player_class = {
         {
             "name": "Mace Bash",
             "level": "-",
-            "description": "N/A.",
             "damage": "8 Physical",
             "scaling": "1% INT",
             "cost": "0",
@@ -248,7 +228,6 @@ player_class = {
         {
             "name": "Protect",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",
@@ -260,7 +239,6 @@ player_class = {
         {
             "name": "Bash Combo",
             "level": "-",
-            "description": "N/A.",
             "damage": "7x2 Physical",
             "scaling": "0.7% INT",
             "cost": "2",
@@ -272,7 +250,6 @@ player_class = {
         {
             "name": "Plainarm",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.8% INT",
             "cost": "3",
@@ -284,7 +261,6 @@ player_class = {
         {
             "name": "Ancient Wrath",
             "level": "-",
-            "description": "N/A.",
             "damage": "7 Physical",
             "scaling": "1.5% INT",
             "cost": "0",
@@ -296,7 +272,6 @@ player_class = {
         {
             "name": "Protector of the Lost",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "2",
@@ -308,7 +283,6 @@ player_class = {
         {
             "name": "Rattler",
             "level": "-",
-            "description": "N/A.",
             "damage": "15 Physical",
             "scaling": "1.25% INT",
             "cost": "3",
@@ -320,7 +294,6 @@ player_class = {
         {
             "name": "Two Gun",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.333% INT",
             "cost": "3",
@@ -332,7 +305,6 @@ player_class = {
         {
             "name": "Two Gun Salute",
             "level": "-",
-            "description": "N/A.",
             "damage": "3.5x2 Physical",
             "scaling": "1.5% INT",
             "cost": "0",
@@ -344,7 +316,6 @@ player_class = {
         {
             "name": "One For All",
             "level": "-",
-            "description": "N/A.",
             "damage": "2.5x3 Physical",
             "scaling": "1% INT",
             "cost": "2",
@@ -356,7 +327,6 @@ player_class = {
         {
             "name": "All For One",
             "level": "-",
-            "description": "N/A.",
             "damage": "2.5x6 Physical",
             "scaling": "1.5% INT",
             "cost": "2",
@@ -368,7 +338,6 @@ player_class = {
         {
             "name": "Soulless Shell",
             "level": "-",
-            "description": "N/A.",
             "damage": "33 Dark",
             "scaling": "1.33% INT",
             "cost": "5",
@@ -380,7 +349,6 @@ player_class = {
         {
             "name": "Valus",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "0.3% INT",
             "cost": "4",
@@ -392,7 +360,6 @@ player_class = {
         {
             "name": "Lifeless Cleave",
             "level": "-",
-            "description": "N/A.",
             "damage": "8 Physical",
             "scaling": "1.25% INT",
             "cost": "0",
@@ -404,7 +371,6 @@ player_class = {
         {
             "name": "Shambling Blow",
             "level": "-",
-            "description": "N/A.",
             "damage": "12 Physical",
             "scaling": "1.35% INT",
             "cost": "1",
@@ -416,7 +382,6 @@ player_class = {
         {
             "name": "Silent Puncture",
             "level": "-",
-            "description": "N/A.",
             "damage": "9x2 Physical",
             "scaling": "1.25% INT",
             "cost": "2",
@@ -428,7 +393,6 @@ player_class = {
         {
             "name": "Goring Charge",
             "level": "-",
-            "description": "N/A.",
             "damage": "16 Physical",
             "scaling": "1.25% INT",
             "cost": "3",
@@ -440,7 +404,6 @@ player_class = {
         {
             "name": "Roaring Champion",
             "level": "-",
-            "description": "N/A.",
             "damage": "-",
             "scaling": "-",
             "cost": "3",

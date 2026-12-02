@@ -3,7 +3,6 @@
 enemy = {
     "name": "Spider",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Spider",
-    "caption": "Average Australian Spider",
     "roles": [
         {
             "area": "Forest",

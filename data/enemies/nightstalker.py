@@ -3,7 +3,6 @@
 enemy = {
     "name": "Nightstalker",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Nightstalker_(Enemy)",
-    "caption": "So good at stealth you forget he even exists.",
     "roles": [
         {
             "area": "Dungeon",

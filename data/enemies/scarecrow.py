@@ -3,7 +3,6 @@
 enemy = {
     "name": "Scarecrow",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Scarecrow",
-    "caption": "\"Just standing here\"",
     "roles": [
         {
             "area": "Pumpkin Road",

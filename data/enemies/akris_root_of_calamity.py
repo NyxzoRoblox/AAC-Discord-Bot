@@ -3,7 +3,6 @@
 enemy = {
     "name": "Akris, Root of Calamity",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Akris,_Root_of_Calamity",
-    "caption": "I AM MAN OF TREES BUT EVIL",
     "roles": [
         {
             "area": "Pumpkin Road",

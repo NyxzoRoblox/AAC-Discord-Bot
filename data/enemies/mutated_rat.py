@@ -3,7 +3,6 @@
 enemy = {
     "name": "Mutated Rat",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mutated_Rat",
-    "caption": "Rat after puberty",
     "roles": [
         {
             "area": "Sewers",

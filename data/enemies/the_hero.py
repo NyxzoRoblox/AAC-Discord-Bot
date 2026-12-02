@@ -3,7 +3,6 @@
 enemy = {
     "name": "The Hero",
     "url": "https://anaveragecampaign.miraheze.org/wiki/The_Hero",
-    "caption": "Bro thinks he's the main character",
     "roles": [
         {
             "area": "Forest",

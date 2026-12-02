@@ -3,7 +3,6 @@
 enemy = {
     "name": "Kaizer",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Kaizer",
-    "caption": "You dare raise your blade against a higher Kindred?",
     "roles": [
         {
             "area": "?",

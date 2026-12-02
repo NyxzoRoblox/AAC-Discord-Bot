@@ -4,7 +4,6 @@ player_class = {
     "name": "Mage",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Mage",
     "kind": "Class",
-    "caption": "-",
     "main_stats": "INT",
     "starter_weapon": "Simple Staff",
     "base_class": "-",
@@ -14,7 +13,6 @@ player_class = {
         {
             "name": "Flame Bolt",
             "level": "Lv 1",
-            "description": "A small dart of flame.",
             "damage": "4 Fire",
             "scaling": "3.25% INT",
             "cost": "0",
@@ -26,7 +24,6 @@ player_class = {
         {
             "name": "Lightning Strike",
             "level": "Lv 3",
-            "description": "A powerful strike of lightning that deals damage to all enemies, deals more damage when focused on less targets.",
             "damage": "9 Lightning",
             "scaling": "2% INT",
             "cost": "4",
@@ -38,7 +35,6 @@ player_class = {
         {
             "name": "Mana Surge",
             "level": "Lv 5",
-            "description": "Bring your mana to its highest potency boosting combat effeciency.",
             "damage": "-",
             "scaling": "-",
             "cost": "1",

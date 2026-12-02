@@ -3,7 +3,6 @@
 enemy = {
     "name": "Grandpa, Rerisen",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Grandpa,_Rerisen",
-    "caption": "huh looks familiar...",
     "roles": [
         {
             "area": "???",

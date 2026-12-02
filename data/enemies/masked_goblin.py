@@ -3,7 +3,6 @@
 enemy = {
     "name": "Masked Goblin",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Masked_Goblin",
-    "caption": "\"Is that The Mask?\"",
     "roles": [
         {
             "area": "Candy Raffle",

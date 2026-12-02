@@ -3,7 +3,6 @@
 enemy = {
     "name": "Undead Mage",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Undead_Mage",
-    "caption": "Will be the death of you",
     "roles": [
         {
             "area": "Dungeon",

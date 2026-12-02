@@ -3,7 +3,6 @@
 enemy = {
     "name": "Felix",
     "url": "https://anaveragecampaign.miraheze.org/wiki/Felix",
-    "caption": "El Asesino.",
     "roles": [
         {
             "area": "Dungeon",
